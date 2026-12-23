@@ -1,0 +1,261 @@
+[
+  {
+    "question": "Wie viele Herzen hat ein Oktopus?",
+    "answer": 3,
+    "display": "3 Herzen",
+    "note": "Quelle: Smithsonian Ocean / Encyclopaedia Britannica (Octopus) – 1 Körperherz (systemisch) + 2 Kiemenherzen. https://www.britannica.com/animal/octopus-mollusk",
+    "funny": true
+  },
+  {
+    "question": "Wie viele Hot Dogs (mit Brötchen) aß Joey Chestnut beim Nathan's Hot Dog Eating Contest am 4. Juli 2021 in 10 Minuten?",
+    "answer": 76,
+    "display": "76 Hot Dogs",
+    "note": "Quelle: Guinness World Records – https://guinnessworldrecords.com/world-records/546576-most-hot-dogs-eaten-at-a-nathans-hot-dog-eating-contest-male (76, Weltrekord, 04.07.2021).",
+    "funny": true
+  },
+  {
+    "question": "Wie oft hat Elizabeth Taylor geheiratet (Anzahl der Eheschließungen)?",
+    "answer": 8,
+    "display": "8 Ehen (mit 7 Männern)",
+    "note": "Quelle: Encyclopaedia Britannica – https://www.britannica.com/biography/Elizabeth-Taylor . Richard Burton heiratete sie zweimal (1964 und 1975). Gefragt sind Eheschließungen, nicht Ehemänner – 7 ist also falsch.",
+    "funny": true
+  },
+  {
+    "question": "John Cages berühmtes „stilles“ Klavierstück, bei dem kein einziger Ton gespielt wird: Wie viele Sekunden dauerte seine Uraufführung durch David Tudor am 29. August 1952?",
+    "answer": 273,
+    "display": "273 Sekunden (4 Minuten 33 Sekunden – daher der Titel „4′33″“)",
+    "note": "Quelle: John Cage Trust – https://www.johncage.org/pp/John-Cage-Work-Detail.cfm?work_ID=17 ; Wikipedia https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3 . Titel bewusst nicht in der Frage, sonst wäre die Lösung verraten. Die Satzlängen werden unterschiedlich angegeben (30\"/2'23\"/1'40\" bzw. 33\"/2'40\"/1'20\"), die Summe ist in beiden Fällen 4'33\" = 273 s.",
+    "funny": true
+  },
+  {
+    "question": "Für wie viele Millionen US-Dollar (inkl. Aufgeld) wurde Maurizio Cattelans mit Klebeband an die Wand geklebte Banane „Comedian“ im November 2024 bei Sotheby's New York versteigert?",
+    "answer": 6.24,
+    "display": "6,24 Millionen US-Dollar (Zuschlag 5,2 Mio. + Aufgeld)",
+    "note": "Quelle: Sotheby's / Hypebeast – https://hypebeast.com/2024/11/maurizio-cattelan-duct-taped-banana-sothebys-auction-record (20.11.2024, Käufer Justin Sun). Achtung: Ohne Aufgeld wären es 5,2 Mio. – die Frage nennt ausdrücklich 'inkl. Aufgeld'.",
+    "funny": true
+  },
+  {
+    "question": "Wie viele Jahre dauerte der Hundertjährige Krieg zwischen England und Frankreich (1337 bis 1453)?",
+    "answer": 116,
+    "display": "116 Jahre",
+    "note": "World History Encyclopedia, https://www.worldhistory.org/Hundred_Years'_War/ ; Britannica datiert 1337–1453, https://www.britannica.com/event/Hundred-Years-War. Pointe: 'hundertjährig' stimmt nicht.",
+    "funny": true
+  },
+  {
+    "question": "Wie viele Sekunden dauerte der erste Motorflug der Gebrüder Wright am 17. Dezember 1903 (Pilot: Orville Wright)?",
+    "answer": 12,
+    "display": "12 Sekunden",
+    "note": "Quelle: Smithsonian National Air and Space Museum – https://insider.si.edu/2011/12/the-wright-brothers-flight-1903 (12 s, 120 ft ≈ 37 m). Gemeint ist ausdrücklich der ERSTE der vier Flüge des Tages (der längste dauerte 59 s).",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Minuten reine Spielzeit dauerte das längste Tennismatch der Geschichte – John Isner gegen Nicolas Mahut, Wimbledon 2010?",
+    "answer": 665,
+    "display": "665 Minuten (11 h 5 min)",
+    "note": "Quelle: Wimbledon / Tennis Majors – https://www.tennismajors.com/news/wimbledon-news/when-isner-beat-mahut-fifth-wimbledons-11-hour-epic-defies-belief-decade-266996.html (11 h 5 min, verteilt auf 3 Tage, 22.–24.06.2010).",
+    "funny": false
+  },
+  {
+    "question": "Isner gegen Mahut, Wimbledon 2010: Wie viele Spiele (Games) wurden im fünften Satz insgesamt gespielt?",
+    "answer": 138,
+    "display": "138 Spiele (70:68)",
+    "note": "Quelle: Wimbledon-Ergebnis 6-4 3-6 6-7(7) 7-6(3) 70-68, z. B. CBS News https://www.cbsnews.com/news/american-isner-wins-marathon-wimbledon-match/ – gefragt sind die Spiele beider Spieler zusammen.",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Jahre alt wurde der Schauspieler und Sänger Johannes Heesters?",
+    "answer": 108,
+    "display": "108 Jahre",
+    "note": "Quelle: Wikipedia / Nachrufe – geb. 5.12.1903 in Amersfoort, gest. 24.12.2011 in Starnberg. https://de.wikipedia.org/wiki/Johannes_Heesters",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Kinder hatte Johann Sebastian Bach insgesamt (aus beiden Ehen, inkl. früh verstorbener)?",
+    "answer": 20,
+    "display": "20 Kinder",
+    "note": "Quelle: Classic FM – https://www.classicfm.com/composers/bach/guides/children/ ; Bach-Archiv Leipzig. 7 mit Maria Barbara, 13 mit Anna Magdalena; nur 10 erreichten das Erwachsenenalter.",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Millionen Maß Bier wurden laut offizieller Wiesn-Bilanz der Stadt München auf dem Oktoberfest 2025 ausgeschenkt?",
+    "answer": 6.5,
+    "display": "rund 6,5 Millionen Maß (= ca. 6,5 Mio. Liter)",
+    "note": "Quelle: muenchen.de, Wiesn-Bilanz 2025 – https://www.muenchen.de/veranstaltungen/oktoberfest/aktuell/wiesn-bilanz-2025-zahlen-und-fakten („etwa 6,5 Millionen Maß“, Angabe der Festwirte; 2024: 7 Mio.). Offizielle Zahl ist gerundet – maßgeblich ist 6,5.",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Augen (Punkte) hat ein normaler sechsseitiger Spielwürfel auf allen Seiten zusammen?",
+    "answer": 21,
+    "display": "21 Augen (1+2+3+4+5+6)",
+    "note": "Mathematisch eindeutig: 1+2+3+4+5+6 = 21.",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Folgen hat die Sitcom „Friends“ insgesamt (10 Staffeln, 1994–2004; ohne Rückblick-Specials)?",
+    "answer": 236,
+    "display": "236 Folgen",
+    "note": "Quelle: Wikipedia, List of Friends episodes – https://en.wikipedia.org/wiki/List_of_Friends_episodes . Doppelfolgen zählen als 2 Folgen (offizielle Produktionszählung); die Clip-Show/Retrospektive 'The One with All the Other Ones' (2004) und die Reunion 2021 zählen nicht.",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Folgen hat die Serie „Game of Thrones“ (8 Staffeln, 2011–2019)?",
+    "answer": 73,
+    "display": "73 Folgen",
+    "note": "Quelle: HBO / Wikipedia – https://en.wikipedia.org/wiki/List_of_Game_of_Thrones_episodes . Spin-offs (House of the Dragon, A Knight of the Seven Kingdoms) zählen nicht.",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Oscars gewann die „Der Herr der Ringe“-Filmtrilogie von Peter Jackson insgesamt (alle drei Filme zusammen)?",
+    "answer": 17,
+    "display": "17 Oscars (4 + 2 + 11)",
+    "note": "Quelle: NZHistory – https://nzhistory.govt.nz/page/lord-rings-wins-11-oscars ; Academy Awards Database. Die Gefährten 4, Die zwei Türme 2, Die Rückkehr des Königs 11. Die Hobbit-Filme zählen nicht.",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Tore fielen insgesamt im WM-Halbfinale 2014 Brasilien gegen Deutschland?",
+    "answer": 8,
+    "display": "8 Tore (1:7)",
+    "note": "Quelle: FIFA – Endstand Brasilien 1:7 Deutschland, 08.07.2014 in Belo Horizonte. https://www.fifa.com/en/tournaments/mens/worldcup/2014brazil",
+    "funny": false
+  },
+  {
+    "question": "Wie viele volle Jahre verbrachte Nelson Mandela insgesamt in Haft (Verhaftung 1962 bis Freilassung 1990)?",
+    "answer": 27,
+    "display": "27 Jahre (genau ca. 27 ½ Jahre: 5.8.1962 – 11.2.1990)",
+    "note": "Quelle: Nelson Mandela Foundation – https://www.nelsonmandela.org/ ('27 years in prison'). Gefragt sind VOLLE Jahre → 27.",
+    "funny": false
+  },
+  {
+    "question": "Wie viele olympische Goldmedaillen hat der Schwimmer Michael Phelps gewonnen?",
+    "answer": 23,
+    "display": "23 Goldmedaillen",
+    "note": "Quelle: Olympics.com – https://www.olympics.com/en/athletes/michael-phelps (23 Gold, 3 Silber, 2 Bronze = 28 Medaillen, 2004–2016). Karriere beendet, Zahl unveränderlich.",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Gramm wiegt eine 1-Euro-Münze laut offizieller Spezifikation?",
+    "answer": 7.5,
+    "display": "7,5 g",
+    "note": "Verordnung (EG) Nr. 975/98 (technische Merkmale der Euro-Münzen), z. B. https://gesetze.legal/eu/vo_eg_98_975/1; auch EZB.",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Millimeter Durchmesser hat eine 2-Euro-Münze laut offizieller Spezifikation?",
+    "answer": 25.75,
+    "display": "25,75 mm",
+    "note": "Verordnung (EG) Nr. 975/98, https://gesetze.legal/eu/vo_eg_98_975/1",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Zentimeter liegt die Oberkante eines Basketballrings laut FIBA-Regeln über dem Boden?",
+    "answer": 305,
+    "display": "305 cm",
+    "note": "FIBA Basketball Equipment / Official Basketball Rules: Oberkante Ring 3.050 mm (Toleranz ±6 mm) über dem Boden, https://refereeing.fiba.basketball/images/docs/doc/5ebfbbb5a9f17da0f62ab2174cebaa85/FIBABasketballEquipment2018.pdf",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Zentimeter beträgt laut Fußballregeln der Abstand zwischen den Innenkanten der beiden Torpfosten?",
+    "answer": 732,
+    "display": "732 cm",
+    "note": "IFAB Laws of the Game, Regel 1: 7,32 m (8 yards) Innenmaß, https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-1---the-field-of-play",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Meter hoch ist der Burj Khalifa in Dubai (architektonische Höhe laut CTBUH)?",
+    "answer": 828,
+    "display": "828 m",
+    "note": "CTBUH Skyscraper Center, https://www.skyscrapercenter.com/building/burj-khalifa/3 (Spitze: 829,8 m – daher 'architektonische Höhe' vorlesen).",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Kilometer lang ist der Gotthard-Basistunnel (auf ganze Kilometer gerundet)?",
+    "answer": 57,
+    "display": "57 km",
+    "note": "AlpTransit Gotthard AG: Oströhre 57,104 km, Weströhre 57,017 km – gerundet in jedem Fall 57 km. Projektkennzahlen: https://raonline.ch/pages/edu/pdf4/GBT_Projekt01.pdf",
+    "funny": false
+  },
+  {
+    "question": "Welche Nummer trägt der letzte Artikel des deutschen Grundgesetzes?",
+    "answer": 146,
+    "display": "Artikel 146",
+    "note": "Grundgesetz, https://www.gesetze-im-internet.de/gg/art_146.html",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Sitze hat der 21. Deutsche Bundestag (gewählt am 23. Februar 2025) laut Wahlergebnis?",
+    "answer": 630,
+    "display": "630 Sitze",
+    "note": "Deutscher Bundestag, Glossar Sitzverteilung: seit Wahlrechtsreform 2023 auf 630 begrenzt, https://www.bundestag.de/services/glossar/sitzverteilung-441992; bpb: https://www.bpb.de/kurz-knapp/zahlen-und-fakten/bundestagswahlen/560970/sitzverteilung/",
+    "funny": false
+  },
+  {
+    "question": "Wie viele volle Jahre war Queen Elizabeth II. Königin des Vereinigten Königreichs?",
+    "answer": 70,
+    "display": "70 Jahre (6.2.1952 – 8.9.2022)",
+    "note": "Guinness World Records: 70 Jahre 214 Tage, https://www.guinnessworldrecords.com/world-records/longest-reigning-queen/",
+    "funny": false
+  },
+  {
+    "question": "In welchem Jahr lief die erste Sendung von „Wetten, dass..?“ im ZDF?",
+    "answer": 1981,
+    "display": "1981 (14. Februar 1981)",
+    "note": "fernsehserien.de, https://www.fernsehserien.de/wetten-dass; Erstsendung 14.02.1981 aus Düsseldorf mit Frank Elstner.",
+    "funny": false
+  },
+  {
+    "question": "In welchem Jahr wurde Coca-Cola erstmals ausgeschenkt?",
+    "answer": 1886,
+    "display": "1886 (8. Mai 1886, Atlanta)",
+    "note": "The Coca-Cola Company, https://www.coca-colacompany.com/about-us/history/the-birth-of-a-refreshing-idea",
+    "funny": false
+  },
+  {
+    "question": "In welchem Jahr wurde die erste SMS verschickt?",
+    "answer": 1992,
+    "display": "1992 (3. Dezember 1992)",
+    "note": "HISTORY.com, https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent – 'Merry Christmas', Neil Papworth, Vodafone-Netz.",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Felder hat ein klassisches Monopoly-Spielbrett (inkl. Eckfelder)?",
+    "answer": 40,
+    "display": "40 Felder",
+    "note": "Spielbrett: 40 Felder, davon 28 Grundstücke; z. B. https://towardsdatascience.com/simulating-monopoly-finding-the-best-properties-using-matlab-130fe557b1ae",
+    "funny": false
+  },
+  {
+    "question": "Wie viele farbige Aufkleber hat ein klassischer 3×3×3-Zauberwürfel insgesamt?",
+    "answer": 54,
+    "display": "54 Aufkleber",
+    "note": "6 Seiten × 9 Felder = 54 (Geometrie, unstrittig).",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Sekunden hat ein Tag mit genau 24 Stunden?",
+    "answer": 86400,
+    "display": "86.400 Sekunden",
+    "note": "24 × 60 × 60 = 86.400 (Formulierung schließt Schaltsekunden-Diskussion aus).",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Meter ist ein offizieller Marathon lang?",
+    "answer": 42195,
+    "display": "42.195 m",
+    "note": "World Athletics Rules (Straßenlauf, Marathon 42,195 km), https://worldathletics.org",
+    "funny": false
+  },
+  {
+    "question": "In wie vielen Sekunden lief Usain Bolt seinen 100-m-Weltrekord bei der WM 2009 in Berlin?",
+    "answer": 9.58,
+    "display": "9,58 s",
+    "note": "World Athletics, https://worldathletics.org/news/news/bolt-again-958-world-record-in-berlin-updat",
+    "funny": false
+  },
+  {
+    "question": "Wie viele Millionen Einwohner hatte Deutschland laut Zensus 2022 (Stichtag 15. Mai 2022)? Antwort in Millionen mit einer Nachkommastelle.",
+    "answer": 82.7,
+    "display": "82,7 Mio. (genau 82.719.540)",
+    "note": "Destatis-Pressemitteilung 25.06.2024 ('82,7 Millionen'); Exaktwert 82.719.540 z. B. Stadt Augsburg, https://augsburg.de/fileadmin/user_upload/buergerservice_rathaus/rathaus/statisiken_und_geodaten/statistiken/kurzmitteilungen/KM_2024_08_Ergebnisse_aus_dem_Zensus_2022.pdf – bewusst auf 82,7 Mio. gerundet, da Länder-Einzelwerte in Quellen leicht abweichen.",
+    "funny": false
+  }
+]
