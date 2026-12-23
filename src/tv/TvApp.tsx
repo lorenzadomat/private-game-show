@@ -5,6 +5,7 @@ import { pointsLabel, TeamTag, teamStyle } from '../components/ui';
 import { useContent } from '../data/contentStore';
 import { games } from '../games/registry';
 import { useAppState } from '../state/store';
+import { eventTitle, themeOf, type Theme } from '../theme/themes';
 import type { AppState, GameId } from '../state/types';
 
 /** Ausdehnung des Inhalts relativ zu `root` – ohne Transformationen (Animationen) und ohne Deko. */
@@ -82,15 +83,39 @@ export function TvApp() {
   else if (s.screen === 'finale') content = <TvFinale s={s} />;
   else content = <TvStandings s={s} />;
 
+  const theme = themeOf(s);
   return (
     <div className="tv" ref={ref} onClick={armed ? undefined : arm}>
       <div className="tv-bg" aria-hidden>
-        <span>🦇</span>
-        <span>🕸️</span>
-        <span>🦇</span>
+        {theme.decor.map((d, i) => (
+          <span key={`${theme.id}-${i}`}>{d}</span>
+        ))}
       </div>
+      <Ambient theme={theme} />
       {content}
       {!armed && <div className="tv-arm">🔊 Einmal klicken: Vollbild + Ton aktivieren</div>}
+    </div>
+  );
+}
+
+/** Leise rieselnder Schnee / Funkeln, je nach Thema. Feste Positionen, damit es nicht bei jedem Neuzeichnen springt. */
+function Ambient({ theme }: { theme: Theme }) {
+  if (theme.ambient.length === 0) return null;
+  return (
+    <div className="tv-ambient" aria-hidden>
+      {Array.from({ length: 18 }, (_, i) => (
+        <span
+          key={`${theme.id}-${i}`}
+          style={{
+            left: `${(i * 37 + 5) % 100}%`,
+            fontSize: `${0.8 + ((i * 7) % 5) * 0.3}em`,
+            animationDuration: `${9 + ((i * 5) % 7)}s`,
+            animationDelay: `${-((i * 2.3) % 12).toFixed(1)}s`,
+          }}
+        >
+          {theme.ambient[i % theme.ambient.length]}
+        </span>
+      ))}
     </div>
   );
 }
@@ -119,7 +144,7 @@ function TvGame({ s, id }: { s: AppState; id: GameId }) {
 function TvWelcome({ s }: { s: AppState }) {
   return (
     <div className="tv-frame center">
-      <h1 className="tv-hero">Spieleabend Halloween</h1>
+      <h1 className="tv-hero">{eventTitle(s)}</h1>
       <p className="tv-sub">
         {s.order.length} Spiele · {s.teams.length} Teams · ein Gesamtsieger
       </p>
@@ -159,12 +184,13 @@ function TvFinale({ s }: { s: AppState }) {
   // Alle Teams auf Platz 1–3 aufs Podest (bei Gleichstand auch mehrere pro Platz): 2. links, 1. Mitte, 3. rechts.
   const onPlace = (p: number) => rows.filter((r) => r.place === p);
   const podium = [...onPlace(2), ...onPlace(1), ...onPlace(3)];
+  const confetti = themeOf(s).confetti;
   return (
     <div className="tv-frame center">
       <div className="confetti" aria-hidden>
         {Array.from({ length: 24 }, (_, i) => (
           <span key={i} style={{ left: `${(i * 41 + 3) % 100}%`, animationDelay: `${((i * 1.7) % 4).toFixed(2)}s` }}>
-            {['🎃', '🍬', '👻', '🦇'][i % 4]}
+            {confetti[i % confetti.length]}
           </span>
         ))}
       </div>

@@ -15,14 +15,16 @@ export function skipGame(d: AppState, id: GameId) {
   (d.skippedAt ??= {})[id] = i;
 }
 
-function restoreGame(d: AppState, id: GameId) {
+/** Nimmt ein Spiel wieder auf – an der Stelle, an der es stand, sonst ans Ende. */
+export function restoreGame(d: AppState, id: GameId) {
   const i = d.skippedAt?.[id];
   d.order.splice(i === undefined ? d.order.length : Math.min(i, d.order.length), 0, id);
   delete d.skippedAt?.[id];
 }
 
-export function GameOrder({ s, onOpen }: { s: AppState; onOpen?: (id: GameId) => void }) {
-  const excluded = ALL_GAMES.filter((id) => !s.order.includes(id));
+export function GameOrder({ s, onOpen, selectedOnly }: { s: AppState; onOpen?: (id: GameId) => void; selectedOnly?: boolean }) {
+  // Im Setup übernimmt die Spieleauswahl das Dazunehmen – dort nur die Reihenfolge.
+  const excluded = selectedOnly ? [] : ALL_GAMES.filter((id) => !s.order.includes(id));
 
   const move = (i: number, delta: number) =>
     update((d) => {
@@ -32,6 +34,7 @@ export function GameOrder({ s, onOpen }: { s: AppState; onOpen?: (id: GameId) =>
 
   return (
     <div className="stack">
+      {s.order.length === 0 && <p className="muted small">Noch kein Spiel ausgewählt.</p>}
       {s.order.map((id, i) => (
         <div key={id} className={`order-row ${s.screen === 'game' && s.activeGame === id ? 'live' : ''}`}>
           <span className="num">{i + 1}.</span>

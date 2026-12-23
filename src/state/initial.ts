@@ -1,18 +1,8 @@
 import { timerIdle } from '../logic/timer';
-import type { AppState, GameId, GameStates, Team } from './types';
+import { THEMES, type ThemeId } from '../theme/themes';
+import type { AppState, GameId, GameStates } from './types';
 
 export const ALL_GAMES: GameId[] = ['top30', 'pantomime', 'pingpong', 'schaetzen', 'bilder', 'gleich', 'minute'];
-
-export const TEAM_PRESETS: Omit<Team, 'id'>[] = [
-  { name: 'Kürbisköpfe', emoji: '🎃', color: '#ff7a1a' },
-  { name: 'Vampire', emoji: '🧛', color: '#e11d48' },
-  { name: 'Hexen', emoji: '🧙', color: '#a855f7' },
-  { name: 'Geister', emoji: '👻', color: '#e2e8f0' },
-  { name: 'Zombies', emoji: '🧟', color: '#22c55e' },
-  { name: 'Fledermäuse', emoji: '🦇', color: '#38bdf8' },
-  { name: 'Spinnen', emoji: '🕷️', color: '#facc15' },
-  { name: 'Skelette', emoji: '💀', color: '#f472b6' },
-];
 
 export function createGameStates(): GameStates {
   return {
@@ -33,10 +23,12 @@ export function createGameStates(): GameStates {
   };
 }
 
-export function createInitialState(): AppState {
+export function createInitialState(theme: ThemeId = 'neutral', title = ''): AppState {
   return {
     v: 1,
-    teams: TEAM_PRESETS.slice(0, 6).map((t, i) => ({ ...t, id: `t${i + 1}` })),
+    theme,
+    title,
+    teams: THEMES[theme].teamPresets.slice(0, 6).map((t, i) => ({ ...t, id: `t${i + 1}` })),
     order: ALL_GAMES.filter((id) => id !== 'minute'),
     screen: 'setup',
     activeGame: null,

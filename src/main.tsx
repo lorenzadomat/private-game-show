@@ -1,9 +1,15 @@
 import React, { useEffect, useState } from 'react';
 import ReactDOM from 'react-dom/client';
 import '@fontsource/creepster';
+import '@fontsource/mountains-of-christmas/700.css';
+import '@fontsource/cinzel-decorative/700.css';
+import '@fontsource/fredoka/600.css';
+import '@fontsource/fredoka/700.css';
 import './styles.css';
 import { loadContent } from './data/contentStore';
 import { HostApp } from './host/HostApp';
+import { useAppState } from './state/store';
+import { eventTitle, themeOf } from './theme/themes';
 import { TvApp } from './tv/TvApp';
 
 function useHash() {
@@ -19,9 +25,16 @@ function useHash() {
 function App() {
   const hash = useHash();
   const isTv = hash === '#/tv';
+  const s = useAppState();
+  const theme = themeOf(s).id;
+  const title = eventTitle(s);
+  // Thema gilt für Steuerung und TV gleichermaßen (Farben + Schrift über [data-theme] in styles.css).
   useEffect(() => {
-    document.title = isTv ? 'Spieleabend – TV' : 'Spieleabend – Steuerung';
-  }, [isTv]);
+    document.documentElement.dataset.theme = theme;
+  }, [theme]);
+  useEffect(() => {
+    document.title = `${title} – ${isTv ? 'TV' : 'Steuerung'}`;
+  }, [isTv, title]);
   return isTv ? <TvApp /> : <HostApp />;
 }
 

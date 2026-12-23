@@ -16,6 +16,10 @@ export interface GameDef {
   title: string;
   category: string;
   emoji: string;
+  /** Ein Satz für die Spieleauswahl. */
+  description: string;
+  /** Wie viel Inhalt vorbereitet ist (für die Spieleauswahl), z. B. „10 Fragen“. */
+  amount?: (c: Content) => string;
   /** Als Funktion, wenn die Regeln von den Einstellungen abhängen. */
   rules: string[] | ((c: Content) => string[]);
   better: Better;
@@ -36,6 +40,8 @@ export const games: Record<GameId, GameDef> = {
     title: 'Top 30',
     category: 'Wissen',
     emoji: '📊',
+    description: 'Teams nennen Einträge aus einem Ranking – je weiter unten, desto mehr Punkte.',
+    amount: (c) => `${c.rankings.length} Rankings`,
     rules: [
       'Jedes Team schreibt verdeckt einen Eintrag aus dem Ranking auf.',
       'Punkte = Platz im Ranking: Platz 30 bringt 30 Punkte, nicht in der Liste 0.',
@@ -52,6 +58,7 @@ export const games: Record<GameId, GameDef> = {
     title: 'Pantomime',
     category: 'Kreativität',
     emoji: '🎭',
+    description: 'Begriffe pantomimisch darstellen, der Partner rät gegen die Uhr.',
     rules: ['Eine Person stellt dar, die andere rät.', 'Alle Begriffe liegen in einem gemeinsamen Topf.', 'Gezählt werden die erratenen Begriffe.'],
     better: 'high',
     scores: pantomimeScores,
@@ -64,6 +71,7 @@ export const games: Record<GameId, GameDef> = {
     title: 'Tischtennisball',
     category: 'Geschicklichkeit',
     emoji: '🏓',
+    description: 'Den Ball so oft aufspringen lassen, wie es die Stufe verlangt – bis Stufe 10.',
     rules: [
       'Der Ball muss genau so oft auf dem Tisch aufkommen wie eure Stufe.',
       'Geschafft: nächste Runde eine Stufe höher. Sonst: Stufe wiederholen.',
@@ -80,7 +88,9 @@ export const games: Record<GameId, GameDef> = {
     title: 'Schätzspiel',
     category: 'Quiz',
     emoji: '🔢',
-    rules: ['10 Fragen mit Zahlenantwort.', 'Alle schreiben verdeckt eine Zahl auf.', 'Wer am nächsten dran ist, bekommt den Punkt.'],
+    description: 'Zahlenfragen schätzen – wer am nächsten dran ist, holt den Punkt.',
+    amount: (c) => `${c.estimateQuestions.length} Fragen`,
+    rules: (c) => [`${c.estimateQuestions.length} Fragen mit Zahlenantwort.`, 'Alle schreiben verdeckt eine Zahl auf.', 'Wer am nächsten dran ist, bekommt den Punkt.'],
     better: 'high',
     scores: schaetzenScores,
     describe: describeWith(schaetzenScores, 'gewonnen'),
@@ -92,6 +102,8 @@ export const games: Record<GameId, GameDef> = {
     title: 'Bilder-Quiz',
     category: 'Gedächtnis',
     emoji: '🖼️',
+    description: 'Ein Bild kurz einprägen, danach Fragen zu Details beantworten.',
+    amount: (c) => `${c.pictureRounds.length} Bilder`,
     rules: (c) => [`Jedes Bild ist ${c.settings.pictureSeconds} Sekunden zu sehen.`, 'Danach kommen 2 Fragen zum Bild.', 'Jede richtige Antwort ist ein Punkt.'],
     better: 'high',
     scores: bilderScores,
@@ -104,6 +116,8 @@ export const games: Record<GameId, GameDef> = {
     title: 'Gleich gedacht',
     category: 'Teamgeist',
     emoji: '🧠',
+    description: 'Beide Partner schreiben zu einer Kategorie dasselbe auf – oder eben nicht.',
+    amount: (c) => `${c.sameThoughtCategories.length} Kategorien`,
     rules: ['Eine Kategorie wird vorgelesen.', 'Beide Partner schreiben getrennt eine Antwort auf.', 'Gleiche Antwort = ein Punkt.'],
     better: 'high',
     scores: gleichScores,
@@ -114,8 +128,10 @@ export const games: Record<GameId, GameDef> = {
   minute: {
     id: 'minute',
     title: 'Die perfekte Minute',
-    category: 'Reservespiel',
+    category: 'Zeitgefühl',
     emoji: '⏱️',
+    description: 'Ohne Uhr im Kopf die Zeit abzählen und im richtigen Moment „Stopp“ rufen.',
+    amount: (c) => `${c.minuteTargets.length} Runden`,
     rules: ['Handys und Uhren weg.', 'Auf das Startsignal zählen alle im Kopf und rufen „Stopp“.', 'Die kleinste Abweichung gewinnt.'],
     better: 'low',
     scores: minuteScores,

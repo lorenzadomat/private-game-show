@@ -4,6 +4,7 @@ import { games } from '../games/registry';
 import { ALL_GAMES } from '../state/initial';
 import { getState, undo, update, useAppState, useUndoCount } from '../state/store';
 import type { AppState, GameId, Screen } from '../state/types';
+import { themeOf } from '../theme/themes';
 import { ContentEditor } from './ContentEditor';
 import { GameOrder } from './GameOrder';
 import { GameScreen } from './GameScreen';
@@ -121,7 +122,9 @@ export function HostApp() {
     <div className="host">
       <div className="host-top">
         <header className="host-bar">
-          <div className="brand">🎃 Spieleabend</div>
+          <div className="brand">
+            {themeOf(s).emoji} Spieleabend
+          </div>
           <nav>
             {tab('setup', null, '⚙️ Setup')}
             {tab('content', null, '🛠 Inhalte')}

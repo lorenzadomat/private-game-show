@@ -1,4 +1,5 @@
 import type { TimerState } from '../logic/timer';
+import type { ThemeId } from '../theme/themes';
 
 export type GameId = 'top30' | 'pantomime' | 'pingpong' | 'schaetzen' | 'bilder' | 'gleich' | 'minute';
 export type Screen = 'setup' | 'overview' | 'game' | 'finale';
@@ -109,7 +110,12 @@ export interface GameStates {
 
 export interface AppState {
   v: 1;
+  /** Optik des Abends (fehlt in alten Speicherständen → Halloween). */
+  theme?: ThemeId;
+  /** Eigener Titel für den Willkommensbildschirm; leer = Titel des Themas. */
+  title?: string;
   teams: Team[];
+  /** Ausgewählte Spiele in Spielreihenfolge. */
   order: GameId[];
   screen: Screen;
   activeGame: GameId | null;

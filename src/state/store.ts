@@ -102,10 +102,11 @@ export function undo() {
   if (prev) commit(prev);
 }
 
+/** Neuer Abend: Thema und Titel bleiben, alles andere fängt von vorne an. */
 export function resetAll() {
   history.length = 0;
   lastCoalesceKey = null;
-  commit(createInitialState());
+  commit(createInitialState(state.theme ?? 'halloween', state.title ?? ''));
 }
 
 function subscribe(l: () => void) {

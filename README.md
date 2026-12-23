@@ -1,4 +1,4 @@
-# Spieleabend Halloween – Gameshow-App
+# Spieleabend – Gameshow-App
 
 App für die Spielleitung: Steuerung auf dem Laptop, eigene TV-Ansicht für den Fernseher.
 Läuft komplett lokal (kein Server, kein Internet nötig).
@@ -16,6 +16,15 @@ npm run dev      # Steuerung unter http://localhost:5173
 
 Der Spielstand wird im Browser gespeichert. Neu laden oder versehentlich schließen ist kein Problem.
 **↶ Rückgängig** macht die letzte Eingabe rückgängig.
+
+## Thema und Spieleauswahl (⚙️ Setup)
+
+- **Thema des Abends:** Halloween, Weihnachten, Silvester oder Neutral. Ändert Hintergrund, Farben, Schrift und Deko
+  auf dem TV und in der Steuerung sofort. Der Titel auf dem Willkommensbildschirm lässt sich frei eintragen
+  (leer = Titel des Themas). Mit „Teamnamen zum Thema übernehmen“ bekommen die Teams passende Namen, Emojis und Farben.
+- **Spieleauswahl:** Alle verfügbaren Spiele als Karten. Antippen wählt ein Spiel für den Abend aus oder ab.
+  Darunter steht die Reihenfolge der ausgewählten Spiele.
+- **Alles zurücksetzen** beginnt einen neuen Abend. Thema und Titel bleiben dabei erhalten.
 
 ## Volle Kontrolle als Spielleitung
 
