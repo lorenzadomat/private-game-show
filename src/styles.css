@@ -1605,4 +1605,149 @@ input[data-dirty] {
 }
 .game-card.selected .check {
   color: var(--accent);
+
+/* ---------- Münzen stoßen ---------- */
+.push-order {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin: 0.5rem 0;
+  padding-left: 1.6rem;
+}
+.push-order li {
+  padding: 0.15rem 0.4rem;
+  border-radius: 8px;
+}
+.push-order li > * {
+  vertical-align: middle;
+  margin-right: 0.6rem;
+}
+.push-order li.done {
+  opacity: 0.55;
+}
+.push-order li.current {
+  background: var(--panel-2);
+  outline: 1px solid var(--orange);
+}
+
+/* ---------- Gleich sortiert ---------- */
+.sort-items {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 1em;
+  width: min(100%, 64em);
+}
+.sort-items.compact {
+  width: min(100%, 40em);
+}
+.sort-items.in-host {
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+.sort-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  background: var(--panel);
+  border: 2px solid var(--line);
+  border-radius: 0.8em;
+  overflow: hidden;
+  min-width: 0;
+}
+.sort-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+.sort-letter {
+  position: absolute;
+  top: 0.3em;
+  left: 0.3em;
+  width: 1.8em;
+  height: 1.8em;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--orange);
+  color: #000;
+  font-weight: 800;
+  font-size: 1.4em;
+  z-index: 1;
+}
+.sort-text-only {
+  aspect-ratio: 4 / 3;
+  display: grid;
+  place-items: center;
+  padding: 1.6em 0.6em 0.6em;
+  font-size: 1.5em;
+  font-weight: 700;
+  text-align: center;
+}
+.sort-label {
+  padding: 0.3em 0.5em;
+  font-size: 1.2em;
+  font-weight: 700;
+  text-align: center;
+}
+.sort-card.small .sort-letter {
+  font-size: 0.9em;
+}
+.sort-card.small .sort-text-only {
+  font-size: 0.95em;
+}
+.sort-card.small .sort-label {
+  font-size: 0.8em;
+}
+.seq {
+  display: inline-flex;
+  gap: 0.25em;
+}
+.seq-item {
+  width: 1.6em;
+  height: 1.6em;
+  display: grid;
+  place-items: center;
+  border-radius: 0.3em;
+  border: 2px solid var(--line);
+  font-weight: 800;
+}
+.seq-item.match {
+  border-color: var(--green);
+  background: color-mix(in srgb, var(--green) 22%, transparent);
+}
+.tv-row.sort-row {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1fr) 3.5em;
+}
+.team-input.sort-input {
+  grid-template-columns: 200px minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
+}
+input.invalid {
+  border-color: var(--red);
+}
+
+/* Inhalte: Bilder zum Sortieren */
+.sort-edit-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 0.6rem;
+  margin-top: 0.6rem;
+  align-items: start;
+}
+.sort-edit-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.image-slot.drop {
+  outline: 2px dashed var(--orange);
+}
+.small-thumb {
+  width: 100%;
+  aspect-ratio: 4 / 3;
 }

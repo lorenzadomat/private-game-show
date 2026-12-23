@@ -200,6 +200,38 @@ const defaultCategories = [
   'Etwas, das wir zwei machen, wenn wir zusammen alleine sind',
 ];
 
+// ---------- Blind eingeschenkt ----------
+
+/** Zielmenge in Gramm; `null` = so voll wie möglich, ohne dass es überläuft. */
+export interface WaterRoundContent {
+  target: number | null;
+}
+
+const defaultWaterRounds: WaterRoundContent[] = [{ target: 200 }, { target: 150 }, { target: null }];
+
+// ---------- Gleich sortiert ----------
+
+export interface SortItem {
+  label: string;
+  /** Bild-Adresse (hochgeladen: /api/images/…); leer = nur der Text wird gezeigt. */
+  src: string;
+}
+
+export interface SortRound {
+  category: string;
+  /** Wonach sortiert wird, steht auf dem TV unter der Kategorie. */
+  hint: string;
+  items: SortItem[];
+}
+
+const item = (label: string): SortItem => ({ label, src: '' });
+
+const defaultSortRounds: SortRound[] = [
+  { category: 'Urlaubsorte', hint: 'Platz 1 = da würde ich am liebsten hin', items: ['Strand in der Karibik', 'Skihütte in den Alpen', 'New York', 'Kreuzfahrt'].map(item) },
+  { category: 'Silvester-Essen', hint: 'Platz 1 = das esse ich am liebsten', items: ['Raclette', 'Fondue', 'Berliner', 'Sushi'].map(item) },
+  { category: 'Fortbewegung', hint: 'Platz 1 = am liebsten', items: ['Fahrrad', 'Auto', 'Zug', 'Flugzeug'].map(item) },
+];
+
 // ---------- Gesamter Inhalt ----------
 
 export interface Content {
@@ -210,6 +242,8 @@ export interface Content {
   pantomimeEmergencyTerms: string[];
   /** Reservespiel „Die perfekte Minute“: Zielzeiten in Sekunden */
   minuteTargets: number[];
+  waterRounds: WaterRoundContent[];
+  sortRounds: SortRound[];
   settings: {
     top30RoundsPerRanking: number;
     pictureSeconds: number;
@@ -224,6 +258,8 @@ export function defaultContent(): Content {
     sameThoughtCategories: defaultCategories,
     pantomimeEmergencyTerms: defaultEmergencyTerms,
     minuteTargets: [30, 60, 90],
+    waterRounds: defaultWaterRounds,
+    sortRounds: defaultSortRounds,
     settings: { top30RoundsPerRanking: 3, pictureSeconds: 30 },
   });
 }
@@ -241,6 +277,8 @@ export function normalizeContent(raw: unknown): Content {
     sameThoughtCategories: arr(c.sameThoughtCategories, d.sameThoughtCategories),
     pantomimeEmergencyTerms: arr(c.pantomimeEmergencyTerms, d.pantomimeEmergencyTerms),
     minuteTargets: arr(c.minuteTargets, d.minuteTargets),
+    waterRounds: arr(c.waterRounds, d.waterRounds),
+    sortRounds: arr(c.sortRounds, d.sortRounds),
     settings: { ...d.settings, ...(c.settings ?? {}) },
   };
 }

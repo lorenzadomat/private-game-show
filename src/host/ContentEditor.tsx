@@ -4,10 +4,12 @@ import { defaultContent, type Content } from '../data/content';
 import { deleteImage, editContent, replaceContent, uploadImage, useContent, useSaveStatus } from '../data/contentStore';
 import { displayName, parseNumber, TOP30_SIZE, updateDisplay } from '../logic/games';
 
-type Section = 'top30' | 'schaetzen' | 'bilder' | 'gleich' | 'pantomime' | 'minute' | 'allgemein';
+type Section = 'top30' | 'wasser' | 'sortieren' | 'schaetzen' | 'bilder' | 'gleich' | 'pantomime' | 'minute' | 'allgemein';
 
 const SECTIONS: { id: Section; label: string }[] = [
   { id: 'top30', label: '📊 Top 30' },
+  { id: 'wasser', label: '💧 Blind eingeschenkt' },
+  { id: 'sortieren', label: '🔀 Gleich sortiert' },
   { id: 'schaetzen', label: '🔢 Schätzspiel' },
   { id: 'bilder', label: '🖼️ Bilder-Quiz' },
   { id: 'gleich', label: '🧠 Gleich gedacht' },
@@ -44,6 +46,8 @@ export function ContentEditor() {
         ))}
       </div>
       {section === 'top30' && <RankingsEditor c={c} />}
+      {section === 'wasser' && <WaterEditor c={c} />}
+      {section === 'sortieren' && <SortEditor c={c} />}
       {section === 'schaetzen' && <EstimateEditor c={c} />}
       {section === 'bilder' && <PictureEditor c={c} />}
       {section === 'gleich' && (
@@ -289,7 +293,17 @@ function EstimateEditor({ c }: { c: Content }) {
 }
 
 /** ↑ ↓ ✕ für Einträge in einer Liste des Inhalts. */
-function ItemActions({ list, i, total, onRemove }: { list: 'estimateQuestions' | 'pictureRounds'; i: number; total: number; onRemove?: () => void }) {
+function ItemActions({
+  list,
+  i,
+  total,
+  onRemove,
+}: {
+  list: 'estimateQuestions' | 'pictureRounds' | 'waterRounds' | 'sortRounds';
+  i: number;
+  total: number;
+  onRemove?: () => void;
+}) {
   return (
     <div className="row tight">
       <button className="small" disabled={i === 0} onClick={() => editContent((d) => move(d[list] as unknown[], i, -1))}>
@@ -421,6 +435,200 @@ function PictureCard({ i, c }: { i: number; c: Content }) {
         </div>
       </div>
     </div>
+  );
+}
+
+// ---------- Blind eingeschenkt ----------
+
+function WaterEditor({ c }: { c: Content }) {
+  return (
+    <Panel
+      title={`Runden (${c.waterRounds.length})`}
+      hint="Pro Runde eine Zielmenge in Gramm – oder „so voll wie möglich“: dann gewinnt die größte Menge, übergelaufen zählt 0."
+      actions={<button onClick={() => editContent((d) => void d.waterRounds.push({ target: 200 }))}>+ Runde</button>}
+    >
+      <div className="stack">
+        {c.waterRounds.map((r, i) => (
+          <div key={i} className="edit-card">
+            <div className="edit-card-head">
+              <b>Runde {i + 1}</b>
+              <ItemActions list="waterRounds" i={i} total={c.waterRounds.length} />
+            </div>
+            <div className="edit-row">
+              <label className="field">
+                Art
+                <select
+                  value={r.target === null ? 'max' : 'target'}
+                  onChange={(e) => editContent((d) => void (d.waterRounds[i].target = e.target.value === 'max' ? null : 200))}
+                >
+                  <option value="target">Zielmenge treffen</option>
+                  <option value="max">So voll wie möglich</option>
+                </select>
+              </label>
+              {r.target !== null && (
+                <label className="field">
+                  Zielmenge (Gramm)
+                  <CommitInput
+                    inputMode="decimal"
+                    value={String(r.target)}
+                    onCommit={(v) => {
+                      const n = parseNumber(v);
+                      if (n !== null && n > 0) editContent((d) => void (d.waterRounds[i].target = n));
+                    }}
+                  />
+                </label>
+              )}
+            </div>
+          </div>
+        ))}
+      </div>
+    </Panel>
+  );
+}
+
+// ---------- Gleich sortiert ----------
+
+/** Bild hochladen (auch per Drag & Drop), ersetzen oder entfernen. */
+function ImageSlot({ src, onChange }: { src: string; onChange: (url: string) => void }) {
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const [over, setOver] = useState(false);
+
+  const upload = async (file: File | undefined) => {
+    if (!file) return;
+    if (!file.type.startsWith('image/')) return setError('Bitte eine Bilddatei wählen.');
+    setBusy(true);
+    setError('');
+    try {
+      const url = await uploadImage(file);
+      onChange(url);
+      if (src) void deleteImage(src);
+    } catch (e) {
+      setError(`Hochladen fehlgeschlagen: ${e instanceof Error ? e.message : e}`);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <div
+      className={`image-slot stack ${over ? 'drop' : ''}`}
+      onDragOver={(e) => {
+        e.preventDefault();
+        setOver(true);
+      }}
+      onDragLeave={() => setOver(false)}
+      onDrop={(e) => {
+        e.preventDefault();
+        setOver(false);
+        void upload(e.dataTransfer.files[0]);
+      }}
+    >
+      {src ? <Picture src={src} className="thumb small-thumb" /> : <div className="picture-missing small-thumb">ohne Bild: nur Text</div>}
+      <div className="row tight">
+        <label className={`button-like small ${busy ? 'disabled' : ''}`}>
+          {busy ? 'Lädt hoch …' : src ? 'Ersetzen' : 'Bild hochladen'}
+          <input type="file" accept="image/*" hidden disabled={busy} onChange={(e) => void upload(e.target.files?.[0])} />
+        </label>
+        {src && (
+          <button
+            className="small"
+            onClick={() => {
+              void deleteImage(src);
+              onChange('');
+            }}
+          >
+            Entfernen
+          </button>
+        )}
+      </div>
+      {error && <span className="bad small">{error}</span>}
+    </div>
+  );
+}
+
+function SortEditor({ c }: { c: Content }) {
+  return (
+    <Panel
+      title={`Kategorien (${c.sortRounds.length})`}
+      hint="Pro Kategorie mehrere Bilder (meist 4). Auf dem TV bekommen sie die Buchstaben A, B, C … – in dieser Reihenfolge. Ohne Bild wird nur der Text gezeigt."
+      actions={
+        <button
+          onClick={() =>
+            editContent((d) => void d.sortRounds.push({ category: '', hint: 'Platz 1 = am liebsten', items: [1, 2, 3, 4].map(() => ({ label: '', src: '' })) }))
+          }
+        >
+          + Kategorie
+        </button>
+      }
+    >
+      <div className="stack">
+        {c.sortRounds.map((r, i) => (
+          <div key={i} className="edit-card">
+            <div className="edit-card-head">
+              <b>Kategorie {i + 1}</b>
+              <ItemActions list="sortRounds" i={i} total={c.sortRounds.length} onRemove={() => r.items.forEach((it) => void deleteImage(it.src))} />
+            </div>
+            <div className="edit-row">
+              <label className="field grow">
+                Kategorie (so steht es auf dem TV)
+                <input
+                  placeholder="z. B. Urlaubsorte"
+                  value={r.category}
+                  onChange={(e) => editContent((d) => void (d.sortRounds[i].category = e.target.value))}
+                />
+              </label>
+              <label className="field grow">
+                Wonach sortiert wird
+                <input
+                  placeholder="z. B. Platz 1 = da will ich am liebsten hin"
+                  value={r.hint}
+                  onChange={(e) => editContent((d) => void (d.sortRounds[i].hint = e.target.value))}
+                />
+              </label>
+            </div>
+            <div className="sort-edit-items">
+              {r.items.map((it, k) => (
+                <div key={k} className="sort-edit-item">
+                  <div className="row spread">
+                    <b>{String.fromCharCode(65 + k)}</b>
+                    <div className="row tight">
+                      <button className="small" disabled={k === 0} onClick={() => editContent((d) => move(d.sortRounds[i].items, k, -1))}>
+                        ←
+                      </button>
+                      <button className="small" disabled={k === r.items.length - 1} onClick={() => editContent((d) => move(d.sortRounds[i].items, k, 1))}>
+                        →
+                      </button>
+                      <button
+                        className="small danger"
+                        disabled={r.items.length <= 2}
+                        onClick={() => {
+                          void deleteImage(it.src);
+                          editContent((d) => void d.sortRounds[i].items.splice(k, 1));
+                        }}
+                      >
+                        ✕
+                      </button>
+                    </div>
+                  </div>
+                  <ImageSlot src={it.src} onChange={(url) => editContent((d) => void (d.sortRounds[i].items[k].src = url))} />
+                  <input
+                    placeholder="Beschriftung"
+                    value={it.label}
+                    onChange={(e) => editContent((d) => void (d.sortRounds[i].items[k].label = e.target.value))}
+                  />
+                </div>
+              ))}
+              {r.items.length < 9 && (
+                <button className="small" onClick={() => editContent((d) => void d.sortRounds[i].items.push({ label: '', src: '' }))}>
+                  + Bild
+                </button>
+              )}
+            </div>
+          </div>
+        ))}
+      </div>
+    </Panel>
   );
 }
 

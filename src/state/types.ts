@@ -1,7 +1,7 @@
 import type { TimerState } from '../logic/timer';
 import type { ThemeId } from '../theme/themes';
 
-export type GameId = 'top30' | 'pantomime' | 'pingpong' | 'schaetzen' | 'bilder' | 'gleich' | 'minute';
+export type GameId = 'top30' | 'pantomime' | 'pingpong' | 'schaetzen' | 'bilder' | 'gleich' | 'minute' | 'muenzen' | 'wasser' | 'sortieren';
 export type Screen = 'setup' | 'overview' | 'game' | 'finale';
 
 export interface Team {
@@ -98,6 +98,33 @@ export interface MinuteState {
   finishedRounds: number[];
 }
 
+export interface MuenzenState {
+  round: number;
+  /** Anzahl Runden; ohne Angabe so viele wie Teams (jedes Team fängt einmal an). */
+  roundsCount?: number;
+  /** Runde → wie viele Teams der Stoß-Reihenfolge schon gestoßen haben. */
+  pushed: Record<number, number>;
+  /** Runde → Teams nach Nähe zur Kante, nächste zuerst. Fehlende Teams: Münze vom Tisch. */
+  ranking: Record<number, string[]>;
+  evaluated: Record<number, boolean>;
+}
+
+export interface WasserState {
+  round: number;
+  /** Runde → Team → gewogene Menge (Text wie eingegeben). */
+  values: Record<number, Record<string, string>>;
+  /** Runde → Team → übergelaufen (nur in der Runde „so voll wie möglich“). */
+  overflow: Record<number, Record<string, boolean>>;
+  revealed: Record<number, boolean>;
+}
+
+export interface SortierenState {
+  index: number;
+  /** Kategorie → Team → [Reihenfolge Partner 1, Reihenfolge Partner 2] wie eingegeben, z. B. "BADC". */
+  orders: Record<number, Record<string, [string, string]>>;
+  revealed: Record<number, boolean>;
+}
+
 export interface GameStates {
   top30: Top30State;
   pantomime: PantomimeState;
@@ -106,6 +133,9 @@ export interface GameStates {
   bilder: BilderState;
   gleich: GleichState;
   minute: MinuteState;
+  muenzen: MuenzenState;
+  wasser: WasserState;
+  sortieren: SortierenState;
 }
 
 export interface AppState {

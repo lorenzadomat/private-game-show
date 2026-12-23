@@ -1,5 +1,6 @@
 import type { Ranking } from '../data/content';
-import type { MinuteState, PingpongState, Top30Answer, Top30Round } from '../state/types';
+import type { MinuteState, MuenzenState, PingpongState, SortierenState, Top30Answer, Top30Round, WasserState } from '../state/types';
+import { rankByScore } from './scoring';
 
 // ---------- Top 30 ----------
 
@@ -195,5 +196,117 @@ export function minuteScores(state: MinuteState, targets: number[], teamIds: str
 export function countTrue(map: Record<string, Record<string, boolean>>, teamIds: string[]): Record<string, number> {
   const scores: Record<string, number> = Object.fromEntries(teamIds.map((id) => [id, 0]));
   for (const entry of Object.values(map)) for (const id of teamIds) if (entry[id]) scores[id] += 1;
+  return scores;
+}
+
+// ---------- Platzpunkte pro Runde (Münzen stoßen, Blind eingeschenkt) ----------
+
+/** Platz 1 bekommt so viele Punkte, wie es Teams gibt, jeder Platz danach einen weniger; ohne Platz 0. */
+export function placePoints(place: number | undefined, teamCount: number): number {
+  return place === undefined ? 0 : Math.max(0, teamCount - place + 1);
+}
+
+// ---------- Münzen stoßen ----------
+
+/** Stoß-Reihenfolge einer Runde: jede Runde beginnt das nächste Team (Runde 0 = Teamreihenfolge). */
+export function rotatedOrder(teamIds: string[], round: number): string[] {
+  const n = teamIds.length;
+  if (n === 0) return [];
+  const start = ((round % n) + n) % n;
+  return teamIds.map((_, k) => teamIds[(start + k) % n]);
+}
+
+/** Rundenpunkte: `ranking` = Teams nach Nähe zur Kante (nächste zuerst); nicht enthaltene Teams sind vom Tisch. */
+export function coinRoundPoints(ranking: string[], teamIds: string[]): Record<string, number> {
+  const ranked = ranking.filter((id) => teamIds.includes(id));
+  return Object.fromEntries(teamIds.map((id) => [id, placePoints(ranked.includes(id) ? ranked.indexOf(id) + 1 : undefined, teamIds.length)]));
+}
+
+export function muenzenScores(state: MuenzenState, teamIds: string[]): Record<string, number> {
+  const scores: Record<string, number> = Object.fromEntries(teamIds.map((id) => [id, 0]));
+  for (const [round, done] of Object.entries(state.evaluated)) {
+    if (!done) continue;
+    const points = coinRoundPoints(state.ranking[Number(round)] ?? [], teamIds);
+    for (const id of teamIds) scores[id] += points[id];
+  }
+  return scores;
+}
+
+// ---------- Blind eingeschenkt ----------
+
+/** Eine Runde: Zielmenge in Gramm, oder `null` = so voll wie möglich, ohne dass es überläuft. */
+export interface WaterRound {
+  target: number | null;
+}
+
+/**
+ * Rundenpunkte: Zielrunde → kleinste Abweichung gewinnt; Vollrunde → meiste Menge gewinnt, übergelaufen = 0 Punkte.
+ * Gleichstand teilt sich den Platz. Ohne gültige Zahl gibt es 0 Punkte.
+ */
+export function waterRoundPoints(
+  round: WaterRound,
+  values: Record<string, string>,
+  overflow: Record<string, boolean>,
+  teamIds: string[],
+): Record<string, number> {
+  const scores: Record<string, number> = {};
+  for (const id of teamIds) {
+    const n = parseNumber(values[id] ?? '');
+    if (n === null) continue;
+    if (round.target === null) {
+      if (!overflow[id]) scores[id] = n;
+    } else scores[id] = Math.abs(n - round.target);
+  }
+  const valid = teamIds.filter((id) => id in scores);
+  const places = rankByScore(scores, valid, round.target === null ? 'high' : 'low');
+  return Object.fromEntries(teamIds.map((id) => [id, placePoints(places[id], teamIds.length)]));
+}
+
+export function wasserScores(state: WasserState, rounds: WaterRound[], teamIds: string[]): Record<string, number> {
+  const scores: Record<string, number> = Object.fromEntries(teamIds.map((id) => [id, 0]));
+  rounds.forEach((round, r) => {
+    if (!state.revealed[r]) return;
+    const points = waterRoundPoints(round, state.values[r] ?? {}, state.overflow[r] ?? {}, teamIds);
+    for (const id of teamIds) scores[id] += points[id];
+  });
+  return scores;
+}
+
+// ---------- Gleich sortiert ----------
+
+export const orderLetter = (i: number) => String.fromCharCode(65 + i);
+
+/**
+ * Liest eine Reihenfolge wie „B A D C“, „badc“, „B-A-D-C“ oder „2 1 4 3“ → Indizes [1, 0, 3, 2].
+ * Gültig nur, wenn jedes der `count` Elemente genau einmal vorkommt.
+ */
+export function parseOrder(input: string, count: number): number[] | null {
+  const s = input.toUpperCase();
+  const digits = s.match(/\d/g);
+  const letters = s.match(/[A-Z]/g);
+  let idx: number[];
+  if (digits && !letters) idx = digits.map((d) => Number(d) - 1);
+  else if (letters && !digits) idx = letters.map((l) => l.charCodeAt(0) - 65);
+  else return null;
+  if (idx.length !== count) return null;
+  if (new Set(idx).size !== count || idx.some((i) => i < 0 || i >= count)) return null;
+  return idx;
+}
+
+/** Anzahl der Positionen, an denen beide dasselbe Element haben. */
+export function orderMatches(a: number[] | null, b: number[] | null): number {
+  if (!a || !b) return 0;
+  return a.filter((x, i) => b[i] === x).length;
+}
+
+export function sortierenScores(state: SortierenState, itemCounts: number[], teamIds: string[]): Record<string, number> {
+  const scores: Record<string, number> = Object.fromEntries(teamIds.map((id) => [id, 0]));
+  itemCounts.forEach((count, r) => {
+    if (!state.revealed[r]) return;
+    for (const id of teamIds) {
+      const [a, b] = state.orders[r]?.[id] ?? ['', ''];
+      scores[id] += orderMatches(parseOrder(a, count), parseOrder(b, count));
+    }
+  });
   return scores;
 }

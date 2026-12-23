@@ -6,10 +6,13 @@ import type { AppState, GameId } from '../state/types';
 import { BilderHost, bilderScores, BilderTv } from './Bilder';
 import { GleichHost, gleichScores, GleichTv } from './Gleich';
 import { MinuteHost, minuteScores, MinuteTv } from './Minute';
+import { MuenzenHost, muenzenScores, MuenzenTv } from './Muenzen';
 import { PantomimeHost, pantomimeScores, PantomimeTv } from './Pantomime';
 import { describePingpong, PingpongHost, pingpongScores, PingpongTv } from './Pingpong';
 import { SchaetzenHost, schaetzenScores, SchaetzenTv } from './Schaetzen';
+import { SortierenHost, sortierenScores, SortierenTv } from './Sortieren';
 import { Top30Host, top30Scores, Top30Tv } from './Top30';
+import { waterRoundTitle, WasserHost, wasserScores, WasserTv } from './Wasser';
 
 export interface GameDef {
   id: GameId;
@@ -52,6 +55,57 @@ export const games: Record<GameId, GameDef> = {
     describe: describeWith(top30Scores, 'Ranking-Punkte'),
     Host: Top30Host,
     Tv: Top30Tv,
+  },
+  muenzen: {
+    id: 'muenzen',
+    title: 'Münzen stoßen',
+    description: 'Münzen reihum über den Tisch stoßen – am nächsten an der Kante gewinnt, Wegschießen erlaubt.',
+    category: 'Geschicklichkeit',
+    emoji: '🪙',
+    rules: [
+      'Jedes Team hat eine markierte Münze und stößt sie über den Tisch – so nah wie möglich an die Kante.',
+      'Die Reihenfolge rotiert: jede Runde fängt ein anderes Team an. Fremde Münzen dürfen weggeschossen werden.',
+      'Nach jeder Runde: nächste Münze an der Kante = meiste Punkte. Runtergefallen = 0 Punkte.',
+    ],
+    better: 'high',
+    scores: (s) => muenzenScores(s),
+    describe: describeWith((s) => muenzenScores(s), 'Punkte'),
+    Host: MuenzenHost,
+    Tv: MuenzenTv,
+  },
+  wasser: {
+    id: 'wasser',
+    title: 'Blind eingeschenkt',
+    description: 'Mit verbundenen Augen eine Zielmenge einschenken – oder so voll wie möglich, ohne Überlaufen.',
+    category: 'Fingerspitzengefühl',
+    emoji: '💧',
+    rules: (c) => [
+      'Augen verbunden, allein einschenken – pro Runde ist der andere Partner dran.',
+      `Runden: ${c.waterRounds.map(waterRoundTitle).join(' · ') || '–'}`,
+      'Pro Runde Platzpunkte, die zusammengezählt werden. Übergelaufen = 0 Punkte.',
+    ],
+    better: 'high',
+    scores: wasserScores,
+    describe: describeWith(wasserScores, 'Punkte'),
+    Host: WasserHost,
+    Tv: WasserTv,
+  },
+  sortieren: {
+    id: 'sortieren',
+    title: 'Gleich sortiert',
+    description: 'Beide Partner bringen dieselben Bilder getrennt in eine Reihenfolge – Punkt pro gleicher Position.',
+    category: 'Teamgeist',
+    emoji: '🔀',
+    rules: [
+      'Zu jeder Kategorie gibt es mehrere Bilder (A, B, C …).',
+      'Beide Partner schreiben getrennt ihre Reihenfolge auf – ohne Absprache.',
+      'Jede Position, an der beide dasselbe haben, bringt einen Punkt.',
+    ],
+    better: 'high',
+    scores: sortierenScores,
+    describe: describeWith(sortierenScores, 'gleich'),
+    Host: SortierenHost,
+    Tv: SortierenTv,
   },
   pantomime: {
     id: 'pantomime',

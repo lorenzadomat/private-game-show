@@ -2,17 +2,25 @@ import { describe, expect, it } from 'vitest';
 import type { Ranking } from '../data/content';
 import {
   closestTeams,
+  coinRoundPoints,
   countTrue,
   findRank,
   minuteScores,
+  muenzenScores,
   nextTurn,
+  orderMatches,
   parseNumber,
+  parseOrder,
   pingpongScores,
   previewAnswer,
+  rotatedOrder,
   scoreRounds,
+  sortierenScores,
   top30Scores,
   updateDisplay,
   usedRanks,
+  waterRoundPoints,
+  wasserScores,
 } from './games';
 import { pointsFromPlaces, rankByScore, totalPoints } from './scoring';
 import { formatTime, pauseTimer, startTimer, timeLeft, timerIdle } from './timer';
@@ -189,5 +197,68 @@ describe('Timer', () => {
     expect(timeLeft(t, 100_000)).toBe(0);
     expect(formatTime(59_100)).toBe('1:00');
     expect(formatTime(9_000)).toBe('0:09');
+  });
+});
+
+describe('Münzen stoßen', () => {
+  it('rotiert die Reihenfolge, jede Runde fängt das nächste Team an', () => {
+    expect(rotatedOrder(['a', 'b', 'c'], 0)).toEqual(['a', 'b', 'c']);
+    expect(rotatedOrder(['a', 'b', 'c'], 1)).toEqual(['b', 'c', 'a']);
+    expect(rotatedOrder(['a', 'b', 'c'], 2)).toEqual(['c', 'a', 'b']);
+    expect(rotatedOrder(['a', 'b', 'c'], 3)).toEqual(['a', 'b', 'c']);
+  });
+
+  it('gibt Platzpunkte, Münzen vom Tisch bekommen 0', () => {
+    expect(coinRoundPoints(['c', 'a'], ['a', 'b', 'c', 'd'])).toEqual({ c: 4, a: 3, b: 0, d: 0 });
+  });
+
+  it('zählt nur gewertete Runden', () => {
+    const state = { round: 1, pushed: {}, ranking: { 0: ['a', 'b'], 1: ['b', 'a'] }, evaluated: { 0: true, 1: false } };
+    expect(muenzenScores(state, ['a', 'b'])).toEqual({ a: 2, b: 1 });
+    expect(muenzenScores({ ...state, evaluated: { 0: true, 1: true } }, ['a', 'b'])).toEqual({ a: 3, b: 3 });
+  });
+});
+
+describe('Blind eingeschenkt', () => {
+  const teams = ['a', 'b', 'c', 'd'];
+
+  it('Zielrunde: kleinste Abweichung gewinnt, Gleichstand teilt den Platz', () => {
+    const points = waterRoundPoints({ target: 200 }, { a: '195', b: '205', c: '230', d: '' }, {}, teams);
+    expect(points).toEqual({ a: 4, b: 4, c: 2, d: 0 });
+  });
+
+  it('Vollrunde: meiste Menge gewinnt, übergelaufen gibt 0 Punkte', () => {
+    const points = waterRoundPoints({ target: null }, { a: '310', b: '325', c: '330', d: '290' }, { c: true }, teams);
+    expect(points).toEqual({ b: 4, a: 3, d: 2, c: 0 });
+  });
+
+  it('summiert nur ausgewertete Runden', () => {
+    const state = { round: 0, values: { 0: { a: '200', b: '150' }, 1: { a: '10', b: '100' } }, overflow: {}, revealed: { 0: true } };
+    expect(wasserScores(state, [{ target: 200 }, { target: null }], ['a', 'b'])).toEqual({ a: 2, b: 1 });
+  });
+});
+
+describe('Gleich sortiert', () => {
+  it('liest Reihenfolgen als Buchstaben oder Zahlen', () => {
+    expect(parseOrder('B A D C', 4)).toEqual([1, 0, 3, 2]);
+    expect(parseOrder('badc', 4)).toEqual([1, 0, 3, 2]);
+    expect(parseOrder('2-1-4-3', 4)).toEqual([1, 0, 3, 2]);
+  });
+
+  it('lehnt unvollständige oder doppelte Reihenfolgen ab', () => {
+    expect(parseOrder('ABC', 4)).toBeNull();
+    expect(parseOrder('AABC', 4)).toBeNull();
+    expect(parseOrder('ABCE', 4)).toBeNull();
+    expect(parseOrder('A1BC', 4)).toBeNull();
+  });
+
+  it('zählt gleiche Positionen', () => {
+    expect(orderMatches([0, 1, 2, 3], [0, 1, 3, 2])).toBe(2);
+    expect(orderMatches([0, 1, 2, 3], null)).toBe(0);
+  });
+
+  it('wertet nur aufgelöste Kategorien', () => {
+    const state = { index: 0, orders: { 0: { a: ['ABCD', 'ABCD'] as [string, string] }, 1: { a: ['AB', 'BA'] as [string, string] } }, revealed: { 0: true } };
+    expect(sortierenScores(state, [4, 2], ['a', 'b'])).toEqual({ a: 4, b: 0 });
   });
 });

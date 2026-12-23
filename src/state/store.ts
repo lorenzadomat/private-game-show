@@ -30,6 +30,8 @@ function migrate(s: AppState): AppState {
   const top30 = s.g?.top30 as unknown as Record<string, unknown> | undefined;
   if (!top30 || 'revealed' in top30 || 'draft' in top30) s.g = { ...s.g, top30: createGameStates().top30 };
   if (top30 && 'drafts' in top30) delete top30.drafts;
+  // Neu hinzugekommene Spiele bekommen ihren Startzustand.
+  s.g = { ...createGameStates(), ...s.g };
   return s;
 }
 

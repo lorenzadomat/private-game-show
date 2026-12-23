@@ -2,7 +2,10 @@ import { timerIdle } from '../logic/timer';
 import { THEMES, type ThemeId } from '../theme/themes';
 import type { AppState, GameId, GameStates } from './types';
 
-export const ALL_GAMES: GameId[] = ['top30', 'pantomime', 'pingpong', 'schaetzen', 'bilder', 'gleich', 'minute'];
+export const ALL_GAMES: GameId[] = ['top30', 'muenzen', 'wasser', 'sortieren', 'pantomime', 'pingpong', 'schaetzen', 'bilder', 'gleich', 'minute'];
+
+/** Spiele, die ein neuer Abend standardmäßig enthält; die übrigen lassen sich im Setup dazunehmen. */
+export const DEFAULT_ORDER: GameId[] = ['top30', 'muenzen', 'wasser', 'sortieren'];
 
 export function createGameStates(): GameStates {
   return {
@@ -20,6 +23,9 @@ export function createGameStates(): GameStates {
     },
     gleich: { index: 0, matches: {}, revealed: {} },
     minute: { roundIdx: 0, phase: 'idle', startedAt: null, stops: {}, finishedRounds: [] },
+    muenzen: { round: 0, pushed: {}, ranking: {}, evaluated: {} },
+    wasser: { round: 0, values: {}, overflow: {}, revealed: {} },
+    sortieren: { index: 0, orders: {}, revealed: {} },
   };
 }
 
@@ -29,7 +35,7 @@ export function createInitialState(theme: ThemeId = 'neutral', title = ''): AppS
     theme,
     title,
     teams: THEMES[theme].teamPresets.slice(0, 6).map((t, i) => ({ ...t, id: `t${i + 1}` })),
-    order: ALL_GAMES.filter((id) => id !== 'minute'),
+    order: [...DEFAULT_ORDER],
     screen: 'setup',
     activeGame: null,
     tvStandings: false,

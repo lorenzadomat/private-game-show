@@ -99,7 +99,7 @@ export function Setup({ s, onStart }: { s: AppState; onStart: () => void }) {
 
       <section className="panel">
         <h2>Teams ({s.teams.length})</h2>
-        <p className="muted small">Geplant sind 5 bis 6 Zweierteams. Der Sieger eines Spiels bekommt so viele Punkte, wie es Teams gibt.</p>
+        <p className="muted small">Geplant sind 7 bis 8 Zweierteams. Der Sieger eines Spiels bekommt so viele Punkte, wie es Teams gibt.</p>
         {!teamsMatchTheme && (
           <p className="small">
             <button className="small" onClick={applyTeamPresets}>
