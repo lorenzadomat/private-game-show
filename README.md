@@ -56,8 +56,8 @@ Hinweise:
   Andere Schreibweisen mit `|` anhängen (`München|Muenchen`).
 - **Schätzspiel:** „Anzeige“ ist der Lösungstext auf dem TV (leer = die Zahl). Änderst du die Zahl, wird sie in der
   Anzeige automatisch mitgeändert.
-- **A, B, C oder D?:** Pro Frage vier Antworten; der Punkt vor einer Antwort markiert die richtige. Die Beispielfragen
-  einfach überschreiben.
+- **A, B, C oder D?:** Pro Frage vier Antworten; der Punkt vor einer Antwort markiert die richtige. Mit „Backup“ markierte
+  Fragen sind Reserve: Der TV zählt sie bei „Frage x von y“ nicht mit und zeigt sie als „Zusatzfrage“.
 - Der **Spielstand** (Teams, Punkte) liegt im Browser. Darum läuft die App immer unter derselben Adresse
   (http://localhost:5173) – bitte immer `npm run dev` verwenden.
 

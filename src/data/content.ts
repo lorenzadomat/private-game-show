@@ -242,6 +242,8 @@ export interface QuizQuestion {
   correct: number;
   /** Nur für die Spielleitung sichtbar (z. B. Quelle oder Hintergrund). */
   note?: string;
+  /** Reservefrage: zählt auf dem TV nicht bei „Frage x von y“ mit und erscheint dort als „Zusatzfrage“. */
+  backup?: boolean;
 }
 
 const defaultQuizQuestions: QuizQuestion[] = [

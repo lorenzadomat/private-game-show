@@ -1119,17 +1119,6 @@
       "note": "Papst Silvester I. starb am 31. Dezember 335. (Lateinisch „silva“ heißt zwar Wald – ist hier aber die Falle.)"
     },
     {
-      "question": "Wie viele Sterne hat die Flagge der Europäischen Union?",
-      "options": [
-        "12",
-        "15",
-        "27",
-        "28"
-      ],
-      "correct": 0,
-      "note": "12 – die Zahl steht für Vollkommenheit, nicht für die Anzahl der Länder."
-    },
-    {
       "question": "In welchem Jahr landete der erste Mensch auf dem Mond?",
       "options": [
         "1959",
@@ -1152,39 +1141,6 @@
       "note": "Auf den Line Islands von Kiribati (UTC+14), z. B. Kiritimati."
     },
     {
-      "question": "Wie viele Knochen hat ein erwachsener Mensch?",
-      "options": [
-        "186",
-        "206",
-        "226",
-        "256"
-      ],
-      "correct": 1,
-      "note": "206. Babys haben noch rund 300, die teils zusammenwachsen."
-    },
-    {
-      "question": "Wie viele Länder sind Mitglied der Europäischen Union (Stand Ende 2026)?",
-      "options": [
-        "25",
-        "26",
-        "27",
-        "28"
-      ],
-      "correct": 2,
-      "note": "27 – seit dem Brexit Anfang 2020 nicht mehr 28."
-    },
-    {
-      "question": "Wie lange braucht das Licht der Sonne bis zur Erde?",
-      "options": [
-        "Etwa 8 Sekunden",
-        "Etwa 8 Minuten",
-        "Etwa 8 Stunden",
-        "Etwa 8 Tage"
-      ],
-      "correct": 1,
-      "note": "Rund 8 Minuten und 20 Sekunden."
-    },
-    {
       "question": "In welchem Land wurde das Feuerwerk erfunden?",
       "options": [
         "China",
@@ -1205,6 +1161,54 @@
       ],
       "correct": 3,
       "note": "1962 in Kanada, von Sam Panopoulos in Chatham (Ontario)."
+    },
+    {
+      "question": "Wie viele Sterne hat die Flagge der Europäischen Union?",
+      "options": [
+        "12",
+        "15",
+        "27",
+        "28"
+      ],
+      "correct": 0,
+      "note": "12 – die Zahl steht für Vollkommenheit, nicht für die Anzahl der Länder.",
+      "backup": true
+    },
+    {
+      "question": "Wie viele Knochen hat ein erwachsener Mensch?",
+      "options": [
+        "186",
+        "206",
+        "226",
+        "256"
+      ],
+      "correct": 1,
+      "note": "206. Babys haben noch rund 300, die teils zusammenwachsen.",
+      "backup": true
+    },
+    {
+      "question": "Wie viele Länder sind Mitglied der Europäischen Union (Stand Ende 2026)?",
+      "options": [
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "correct": 2,
+      "note": "27 – seit dem Brexit Anfang 2020 nicht mehr 28.",
+      "backup": true
+    },
+    {
+      "question": "Wie lange braucht das Licht der Sonne bis zur Erde?",
+      "options": [
+        "Etwa 8 Sekunden",
+        "Etwa 8 Minuten",
+        "Etwa 8 Stunden",
+        "Etwa 8 Tage"
+      ],
+      "correct": 1,
+      "note": "Rund 8 Minuten und 20 Sekunden.",
+      "backup": true
     }
   ]
 }

@@ -1,4 +1,4 @@
-import type { Content } from '../data/content';
+import type { Content, QuizQuestion } from '../data/content';
 import { useContent } from '../data/contentStore';
 import { QUIZ_LETTERS, quizScores as rawScores } from '../logic/games';
 import { timerIdle, type TimerState } from '../logic/timer';
@@ -21,6 +21,13 @@ const durationSec = (g: QuizState) => g.durationSec ?? DEFAULT_SECONDS;
 const questionTimer = (g: QuizState): TimerState => g.timer ?? timerIdle(durationSec(g) * 1000);
 /** Timer auf die volle Zeit zurück (bei jeder neuen Frage). */
 const resetTimer = (g: QuizState) => void (g.timer = timerIdle(durationSec(g) * 1000));
+
+/** „Frage 3 von 10“ – Backup-Fragen zählen nicht mit und heißen „Zusatzfrage“. */
+export function quizKicker(questions: QuizQuestion[], i: number): string {
+  if (questions[i]?.backup) return 'Zusatzfrage';
+  const pos = questions.slice(0, i + 1).filter((q) => !q.backup).length;
+  return `Frage ${pos} von ${questions.filter((q) => !q.backup).length}`;
+}
 
 export function QuizHost({ s }: { s: AppState }) {
   const c = useContent();
@@ -58,7 +65,7 @@ export function QuizHost({ s }: { s: AppState }) {
           onChange={goTo}
           preview={(n) => (
             <>
-              {questions[n].question}
+              {questions[n].backup && <span className="warn-badge">Backup</span>} {questions[n].question}
               <span className="muted small">
                 {' '}
                 → {QUIZ_LETTERS[questions[n].correct]}: {questions[n].options[questions[n].correct]}
@@ -66,6 +73,9 @@ export function QuizHost({ s }: { s: AppState }) {
             </>
           )}
         />
+        <div className="muted small">
+          {quizKicker(questions, i)} {q.backup && <span className="warn-badge">Backup – nur bei Bedarf</span>}
+        </div>
         <h2 className="question">{q.question}</h2>
         <ol className="quiz-options">
           {QUIZ_LETTERS.map((letter, o) => (
@@ -151,7 +161,7 @@ export function QuizTv({ s }: { s: AppState }) {
   return (
     <div className="tv-stack">
       <div className="tv-kicker">
-        Frage {i + 1} von {questions.length}
+        {quizKicker(questions, i)}
       </div>
       <h1 className="tv-question">{q.question}</h1>
       {!revealed && <TvTimer timer={questionTimer(g)} />}

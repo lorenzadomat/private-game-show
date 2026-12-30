@@ -300,7 +300,7 @@ function QuizEditor({ c }: { c: Content }) {
   return (
     <Panel
       title={`Quizfragen (${c.quizQuestions.length})`}
-      hint="Vier Antworten pro Frage; den Punkt vor die richtige setzen. Der Hinweis ist nur für dich sichtbar."
+      hint="Vier Antworten pro Frage; den Punkt vor die richtige setzen. Der Hinweis ist nur für dich sichtbar. Backup-Fragen am besten ans Ende schieben."
       actions={<button onClick={() => editContent((d) => void d.quizQuestions.push({ question: '', options: ['', '', '', ''], correct: 0 }))}>+ Frage</button>}
     >
       <div className="stack">
@@ -308,6 +308,10 @@ function QuizEditor({ c }: { c: Content }) {
           <div key={i} className="edit-card">
             <div className="edit-card-head">
               <b>Frage {i + 1}</b>
+              <label className="field inline">
+                <input type="checkbox" checked={!!q.backup} onChange={(e) => editContent((d) => void (d.quizQuestions[i].backup = e.target.checked || undefined))} />
+                Backup (nur bei Bedarf, zählt auf dem TV nicht mit)
+              </label>
               <ItemActions list="quizQuestions" i={i} total={c.quizQuestions.length} />
             </div>
             <input placeholder="Frage" value={q.question} onChange={(e) => editContent((d) => void (d.quizQuestions[i].question = e.target.value))} />

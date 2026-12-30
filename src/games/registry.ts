@@ -114,9 +114,12 @@ export const games: Record<GameId, GameDef> = {
     category: 'Quiz',
     emoji: '❓',
     description: 'Quizfragen mit vier Antworten – eine davon ist richtig.',
-    amount: (c) => `${c.quizQuestions.length} Fragen`,
+    amount: (c) => {
+      const backup = c.quizQuestions.filter((q) => q.backup).length;
+      return `${c.quizQuestions.length - backup} Fragen${backup ? ` + ${backup} Backup` : ''}`;
+    },
     rules: (c) => [
-      `${c.quizQuestions.length} Fragen mit je vier Antworten (A, B, C, D) – genau eine ist richtig.`,
+      `${c.quizQuestions.filter((q) => !q.backup).length} Fragen mit je vier Antworten (A, B, C, D) – genau eine ist richtig.`,
       'Jedes Team schreibt verdeckt seinen Buchstaben auf einen Zettel.',
       'Jede richtige Antwort ist ein Punkt.',
     ],
