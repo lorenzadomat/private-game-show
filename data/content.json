@@ -1210,5 +1210,99 @@
       "note": "Rund 8 Minuten und 20 Sekunden.",
       "backup": true
     }
+  ],
+  "sortRounds": [
+    {
+      "category": "Silvester-Essen",
+      "hint": "Platz 1 = das esse ich an Silvester am liebsten",
+      "items": [
+        {
+          "label": "🧀 Raclette",
+          "src": ""
+        },
+        {
+          "label": "🫕 Fondue",
+          "src": ""
+        },
+        {
+          "label": "🥔 Kartoffelsalat mit Würstchen",
+          "src": ""
+        },
+        {
+          "label": "🍕 Pizza bestellen",
+          "src": ""
+        }
+      ]
+    },
+    {
+      "category": "Neujahrsvorsätze",
+      "hint": "Platz 1 = halte ich am längsten durch",
+      "items": [
+        {
+          "label": "🏋️ Mehr Sport",
+          "src": ""
+        },
+        {
+          "label": "🥦 Gesünder essen",
+          "src": ""
+        },
+        {
+          "label": "📵 Weniger Handy",
+          "src": ""
+        },
+        {
+          "label": "🍷 Weniger Alkohol",
+          "src": ""
+        }
+      ]
+    },
+    {
+      "category": "Party-Musik",
+      "hint": "Platz 1 = am liebsten",
+      "items": [
+        {
+          "label": "🎤 Schlager",
+          "src": ""
+        },
+        {
+          "label": "🎧 Techno",
+          "src": ""
+        },
+        {
+          "label": "🎸 Rock",
+          "src": ""
+        },
+        {
+          "label": "🎶 Charts",
+          "src": ""
+        }
+      ]
+    },
+    {
+      "category": "Urlaub 2027",
+      "hint": "Platz 1 = da will ich 2027 am liebsten hin",
+      "items": [
+        {
+          "label": "🏝️ Strandurlaub",
+          "src": ""
+        },
+        {
+          "label": "🏙️ Städtetrip",
+          "src": ""
+        },
+        {
+          "label": "⛺ Camping/Festival",
+          "src": ""
+        },
+        {
+          "label": "🎿 Skiurlaub",
+          "src": ""
+        },
+        {
+          "label": "🚢 Kreuzfahrt",
+          "src": ""
+        }
+      ]
+    }
   ]
 }
