@@ -1217,20 +1217,20 @@
       "hint": "Platz 1 = das esse ich an Silvester am liebsten",
       "items": [
         {
-          "label": "🧀 Raclette",
-          "src": ""
+          "label": "Raclette",
+          "src": "/api/images/sort-raclette.png"
         },
         {
-          "label": "🫕 Fondue",
-          "src": ""
+          "label": "Fondue",
+          "src": "/api/images/sort-fondue.png"
         },
         {
-          "label": "🥔 Kartoffelsalat mit Würstchen",
-          "src": ""
+          "label": "Kartoffelsalat mit Würstchen",
+          "src": "/api/images/sort-kartoffelsalat.png"
         },
         {
-          "label": "🍕 Pizza bestellen",
-          "src": ""
+          "label": "Pizza bestellen",
+          "src": "/api/images/sort-pizza-bestellen.png"
         }
       ]
     },
@@ -1239,20 +1239,20 @@
       "hint": "Platz 1 = halte ich am längsten durch",
       "items": [
         {
-          "label": "🏋️ Mehr Sport",
-          "src": ""
+          "label": "Mehr Sport",
+          "src": "/api/images/sort-sport.png"
         },
         {
-          "label": "🥦 Gesünder essen",
-          "src": ""
+          "label": "Gesünder essen",
+          "src": "/api/images/sort-gesund.png"
         },
         {
-          "label": "📵 Weniger Handy",
-          "src": ""
+          "label": "Weniger Handy",
+          "src": "/api/images/sort-handy.png"
         },
         {
-          "label": "🍷 Weniger Alkohol",
-          "src": ""
+          "label": "Weniger Alkohol",
+          "src": "/api/images/sort-alkohol.png"
         }
       ]
     },
@@ -1261,20 +1261,20 @@
       "hint": "Platz 1 = am liebsten",
       "items": [
         {
-          "label": "🎤 Schlager",
-          "src": ""
+          "label": "Schlager",
+          "src": "/api/images/sort-schlager.png"
         },
         {
-          "label": "🎧 Techno",
-          "src": ""
+          "label": "Techno",
+          "src": "/api/images/sort-techno.png"
         },
         {
-          "label": "🎸 Rock",
-          "src": ""
+          "label": "Rock",
+          "src": "/api/images/sort-rock.png"
         },
         {
-          "label": "🎶 Charts",
-          "src": ""
+          "label": "Charts",
+          "src": "/api/images/sort-charts.png"
         }
       ]
     },
@@ -1283,24 +1283,24 @@
       "hint": "Platz 1 = da will ich 2027 am liebsten hin",
       "items": [
         {
-          "label": "🏝️ Strandurlaub",
-          "src": ""
+          "label": "Strandurlaub",
+          "src": "/api/images/sort-strand.png"
         },
         {
-          "label": "🏙️ Städtetrip",
-          "src": ""
+          "label": "Städtetrip",
+          "src": "/api/images/sort-staedtetrip.png"
         },
         {
-          "label": "⛺ Camping/Festival",
-          "src": ""
+          "label": "Camping/Festival",
+          "src": "/api/images/sort-camping.png"
         },
         {
-          "label": "🎿 Skiurlaub",
-          "src": ""
+          "label": "Skiurlaub",
+          "src": "/api/images/sort-ski.png"
         },
         {
-          "label": "🚢 Kreuzfahrt",
-          "src": ""
+          "label": "Kreuzfahrt",
+          "src": "/api/images/sort-kreuzfahrt.png"
         }
       ]
     },
@@ -1309,20 +1309,20 @@
       "hint": "Platz 1 = hätte ich am liebsten",
       "items": [
         {
-          "label": "🕰️ Zeitreisen",
-          "src": ""
+          "label": "Zeitreisen",
+          "src": "/api/images/sort-zeitreisen.png"
         },
         {
-          "label": "🦸 Fliegen",
-          "src": ""
+          "label": "Fliegen",
+          "src": "/api/images/sort-fliegen.png"
         },
         {
-          "label": "👻 Unsichtbar sein",
-          "src": ""
+          "label": "Unsichtbar sein",
+          "src": "/api/images/sort-unsichtbar.png"
         },
         {
-          "label": "🧠 Gedanken lesen",
-          "src": ""
+          "label": "Gedanken lesen",
+          "src": "/api/images/sort-gedanken.png"
         }
       ]
     },
@@ -1331,20 +1331,20 @@
       "hint": "Platz 1 = am wahrscheinlichsten",
       "items": [
         {
-          "label": "🕺 Noch auf der Tanzfläche",
-          "src": ""
+          "label": "Noch auf der Tanzfläche",
+          "src": "/api/images/sort-tanzflaeche.png"
         },
         {
-          "label": "😴 Längst im Bett",
-          "src": ""
+          "label": "Längst im Bett",
+          "src": "/api/images/sort-bett.png"
         },
         {
-          "label": "💬 In tiefgründigen Gesprächen",
-          "src": ""
+          "label": "In tiefgründigen Gesprächen",
+          "src": "/api/images/sort-gespraeche.png"
         },
         {
-          "label": "🍟 Am Kühlschrank auf Snack-Suche",
-          "src": ""
+          "label": "Am Kühlschrank auf Snack-Suche",
+          "src": "/api/images/sort-kuehlschrank.png"
         }
       ]
     }
