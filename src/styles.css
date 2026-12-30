@@ -1628,7 +1628,7 @@ input[data-dirty] {
 }
 .push-order li.current {
   background: var(--panel-2);
-  outline: 1px solid var(--orange);
+  outline: 1px solid var(--accent);
 }
 
 /* ---------- Gleich sortiert ---------- */
@@ -1672,7 +1672,7 @@ input[data-dirty] {
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: var(--orange);
+  background: var(--accent);
   color: #000;
   font-weight: 800;
   font-size: 1.4em;
@@ -1746,7 +1746,7 @@ input.invalid {
   border-radius: 8px;
 }
 .image-slot.drop {
-  outline: 2px dashed var(--orange);
+  outline: 2px dashed var(--accent);
 }
 .small-thumb {
   width: 100%;
