@@ -973,5 +973,70 @@
     ],
     "correct": 3,
     "note": "Von lateinisch „prodesse“ = nützen: „Es möge nützen“."
+  },
+  {
+    "nr": 76,
+    "level": "schwer",
+    "question": "Welche dieser Früchte ist botanisch gesehen eine Beere?",
+    "options": [
+      "Erdbeere",
+      "Himbeere",
+      "Brombeere",
+      "Banane"
+    ],
+    "correct": 3,
+    "note": "Die Banane. Erdbeeren sind Sammelnussfrüchte, Himbeeren und Brombeeren Sammelsteinfrüchte."
+  },
+  {
+    "nr": 77,
+    "level": "schwer",
+    "question": "Welches Land hat das Einhorn als Nationaltier?",
+    "options": [
+      "Irland",
+      "Wales",
+      "Schottland",
+      "Island"
+    ],
+    "correct": 2,
+    "note": "Schottland. Wales hat den roten Drachen."
+  },
+  {
+    "nr": 78,
+    "level": "schwer",
+    "question": "Welcher Monat war im ursprünglichen römischen Kalender der erste des Jahres?",
+    "options": [
+      "Januar",
+      "Februar",
+      "März",
+      "September"
+    ],
+    "correct": 2,
+    "note": "Der März. Daher heißt der Oktober („octo“ = acht) so, obwohl er heute der 10. Monat ist."
+  },
+  {
+    "nr": 79,
+    "level": "schwer",
+    "question": "Wo verbrennt man an Silvester traditionell lebensgroße Puppen, den „Año Viejo“ (das alte Jahr)?",
+    "options": [
+      "Mexiko",
+      "Ecuador",
+      "Spanien",
+      "Argentinien"
+    ],
+    "correct": 1,
+    "note": "In Ecuador (auch in Kolumbien und Peru verbreitet). Die Puppen stellen oft Politiker oder Promis dar."
+  },
+  {
+    "nr": 80,
+    "level": "schwer",
+    "question": "Welcher Vogel kann als einziger auch rückwärts fliegen?",
+    "options": [
+      "Kolibri",
+      "Schwalbe",
+      "Specht",
+      "Eisvogel"
+    ],
+    "correct": 0,
+    "note": "Der Kolibri – er kann sogar in der Luft stehen."
   }
 ]
