@@ -1,0 +1,652 @@
+[
+  {
+    "nr": 1,
+    "level": "leicht",
+    "question": "Wie viele Beine hat eine Spinne?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correct": 1,
+    "note": "Insekten haben 6 Beine, Spinnen 8."
+  },
+  {
+    "nr": 2,
+    "level": "leicht",
+    "question": "Welche Farbe entsteht, wenn man Blau und Gelb mischt?",
+    "options": [
+      "Lila",
+      "Orange",
+      "Grün",
+      "Braun"
+    ],
+    "correct": 2,
+    "note": "Grundschul-Farbenlehre."
+  },
+  {
+    "nr": 3,
+    "level": "leicht",
+    "question": "Wie heißt der Schneemann in „Die Eiskönigin“?",
+    "options": [
+      "Olaf",
+      "Sven",
+      "Kristoff",
+      "Hans"
+    ],
+    "correct": 0,
+    "note": "Sven ist das Rentier, Kristoff der Eislieferant, Hans der Bösewicht."
+  },
+  {
+    "nr": 4,
+    "level": "leicht",
+    "question": "Wie viele Bundesländer hat Deutschland?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "correct": 2,
+    "note": "16 Bundesländer, davon 3 Stadtstaaten."
+  },
+  {
+    "nr": 5,
+    "level": "leicht",
+    "question": "Welche Zahl liegt auf einem normalen Spielwürfel der 6 gegenüber?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "correct": 0,
+    "note": "Gegenüberliegende Seiten ergeben zusammen immer 7."
+  },
+  {
+    "nr": 6,
+    "level": "leicht",
+    "question": "Wie heißt SpongeBobs bester Freund, der Seestern?",
+    "options": [
+      "Thaddäus",
+      "Patrick",
+      "Mr. Krabs",
+      "Sandy"
+    ],
+    "correct": 1,
+    "note": "Patrick Star."
+  },
+  {
+    "nr": 7,
+    "level": "leicht",
+    "question": "Wie viele Ecken hat ein Würfel?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "correct": 2,
+    "note": "8 Ecken, 6 Flächen, 12 Kanten."
+  },
+  {
+    "nr": 8,
+    "level": "leicht",
+    "question": "Wie viele Punkte bekommt ein Land beim Eurovision Song Contest für „douze points“?",
+    "options": [
+      "8",
+      "10",
+      "11",
+      "12"
+    ],
+    "correct": 3,
+    "note": "„Douze“ ist Französisch für zwölf."
+  },
+  {
+    "nr": 9,
+    "level": "leicht",
+    "question": "In welcher Stadt steht der berühmte Schiefe Turm?",
+    "options": [
+      "Pisa",
+      "Rom",
+      "Florenz",
+      "Venedig"
+    ],
+    "correct": 0,
+    "note": "Glockenturm des Doms von Pisa."
+  },
+  {
+    "nr": 10,
+    "level": "leicht",
+    "question": "Welches Tier ist im Logo von Lacoste?",
+    "options": [
+      "Pferd",
+      "Krokodil",
+      "Puma",
+      "Jaguar"
+    ],
+    "correct": 1,
+    "note": "Das Krokodil – Puma ist eine andere Marke."
+  },
+  {
+    "nr": 11,
+    "level": "leicht",
+    "question": "Wie heißt der Trainer von Pikachu im Pokémon-Anime?",
+    "options": [
+      "Rocko",
+      "Gary",
+      "Misty",
+      "Ash"
+    ],
+    "correct": 3,
+    "note": "Ash Ketchum (Original: Satoshi)."
+  },
+  {
+    "nr": 12,
+    "level": "leicht",
+    "question": "Welcher Monat hat die wenigsten Tage?",
+    "options": [
+      "Januar",
+      "Februar",
+      "April",
+      "November"
+    ],
+    "correct": 1,
+    "note": "28 Tage, im Schaltjahr 29."
+  },
+  {
+    "nr": 13,
+    "level": "leicht",
+    "question": "Womit stößt man an Silvester traditionell um Mitternacht an?",
+    "options": [
+      "Glühwein",
+      "Eierlikör",
+      "Apfelschorle",
+      "Sekt"
+    ],
+    "correct": 3,
+    "note": "Sekt bzw. Champagner."
+  },
+  {
+    "nr": 14,
+    "level": "leicht",
+    "question": "Wie viele Spieler einer Fußballmannschaft stehen gleichzeitig auf dem Platz?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correct": 2,
+    "note": "10 Feldspieler + Torwart."
+  },
+  {
+    "nr": 15,
+    "level": "leicht",
+    "question": "Was misst man in Dezibel?",
+    "options": [
+      "Lautstärke",
+      "Temperatur",
+      "Helligkeit",
+      "Geschwindigkeit"
+    ],
+    "correct": 0,
+    "note": "Dezibel (dB) = Schallpegel."
+  },
+  {
+    "nr": 16,
+    "level": "leicht",
+    "question": "Wie heißt der Bösewicht in „Der König der Löwen“?",
+    "options": [
+      "Mufasa",
+      "Timon",
+      "Rafiki",
+      "Scar"
+    ],
+    "correct": 3,
+    "note": "Scar, Simbas Onkel. Mufasa ist Simbas Vater."
+  },
+  {
+    "nr": 17,
+    "level": "mittel",
+    "question": "Wie heißt die Hauptstadt von Australien?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+    ],
+    "correct": 2,
+    "note": "Canberra – nicht Sydney."
+  },
+  {
+    "nr": 18,
+    "level": "mittel",
+    "question": "Welche Farbe hat die „Black Box“ (Flugschreiber) im Flugzeug?",
+    "options": [
+      "Schwarz",
+      "Orange",
+      "Silber",
+      "Rot"
+    ],
+    "correct": 1,
+    "note": "Leuchtend orange, damit man sie nach einem Absturz leichter findet."
+  },
+  {
+    "nr": 19,
+    "level": "mittel",
+    "question": "In welcher Stadt fällt an Silvester der berühmte „Ball Drop“?",
+    "options": [
+      "New York",
+      "London",
+      "Los Angeles",
+      "Chicago"
+    ],
+    "correct": 0,
+    "note": "Am Times Square in New York, seit 1907."
+  },
+  {
+    "nr": 20,
+    "level": "mittel",
+    "question": "Wie heißt der Butler in „Dinner for One“?",
+    "options": [
+      "James",
+      "Henry",
+      "Charles",
+      "Sophie"
+    ],
+    "correct": 0,
+    "note": "Butler James; Miss Sophie feiert ihren 90. Geburtstag."
+  },
+  {
+    "nr": 21,
+    "level": "mittel",
+    "question": "Welcher Silvesterbrauch ist in seiner klassischen Form seit 2018 in der EU verboten?",
+    "options": [
+      "Wunderkerzen",
+      "Bleigießen",
+      "Glücksschweinchen verschenken",
+      "Knallerbsen"
+    ],
+    "correct": 1,
+    "note": "Seit März 2018 dürfen Sets mit Blei nicht mehr verkauft werden (EU-Chemikalienrecht REACH). Heute gießt man Wachs oder Zinn."
+  },
+  {
+    "nr": 22,
+    "level": "mittel",
+    "question": "Wie viele Monate im Jahr haben 31 Tage?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 2,
+    "note": "Januar, März, Mai, Juli, August, Oktober, Dezember."
+  },
+  {
+    "nr": 23,
+    "level": "mittel",
+    "question": "Welches Land hat seit 2023 die meisten Einwohner der Welt?",
+    "options": [
+      "Indien",
+      "China",
+      "USA",
+      "Indonesien"
+    ],
+    "correct": 0,
+    "note": "Laut UN-Schätzung hat Indien China im April 2023 überholt."
+  },
+  {
+    "nr": 24,
+    "level": "mittel",
+    "question": "Aus welchem Land kommt die Band ABBA?",
+    "options": [
+      "Norwegen",
+      "Dänemark",
+      "Finnland",
+      "Schweden"
+    ],
+    "correct": 3,
+    "note": "Stockholm, Schweden. ESC-Sieg 1974 mit „Waterloo“."
+  },
+  {
+    "nr": 25,
+    "level": "mittel",
+    "question": "Welches ist das größte Organ des Menschen?",
+    "options": [
+      "Leber",
+      "Lunge",
+      "Haut",
+      "Darm"
+    ],
+    "correct": 2,
+    "note": "Die Haut, ca. 1,5–2 m² Fläche."
+  },
+  {
+    "nr": 26,
+    "level": "mittel",
+    "question": "In welcher Serie treffen sich die Freunde immer im Café „Central Perk“?",
+    "options": [
+      "How I Met Your Mother",
+      "Friends",
+      "The Big Bang Theory",
+      "Seinfeld"
+    ],
+    "correct": 1,
+    "note": "Friends. Bei HIMYM ist es die Bar „MacLaren’s“."
+  },
+  {
+    "nr": 27,
+    "level": "mittel",
+    "question": "Wie heißt die Hauptstadt von Kanada?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Montreal",
+      "Ottawa"
+    ],
+    "correct": 3,
+    "note": "Ottawa – nicht Toronto."
+  },
+  {
+    "nr": 28,
+    "level": "mittel",
+    "question": "In welchem Jahr kam das erste iPhone auf den Markt?",
+    "options": [
+      "2005",
+      "2009",
+      "2010",
+      "2007"
+    ],
+    "correct": 3,
+    "note": "Verkaufsstart in den USA im Juni 2007, in Deutschland im November 2007."
+  },
+  {
+    "nr": 29,
+    "level": "mittel",
+    "question": "Welches Musikvideo knackte 2012 als erstes auf YouTube die Marke von 1 Milliarde Aufrufen?",
+    "options": [
+      "Gangnam Style",
+      "Baby (Justin Bieber)",
+      "Despacito",
+      "Call Me Maybe"
+    ],
+    "correct": 0,
+    "note": "PSY, Dezember 2012. Despacito kam erst 2017."
+  },
+  {
+    "nr": 30,
+    "level": "mittel",
+    "question": "Wie heißt der Held der Videospielreihe „The Legend of Zelda“?",
+    "options": [
+      "Zelda",
+      "Ganon",
+      "Link",
+      "Epona"
+    ],
+    "correct": 2,
+    "note": "Link. Zelda ist die Prinzessin, Ganon der Bösewicht, Epona das Pferd."
+  },
+  {
+    "nr": 31,
+    "level": "mittel",
+    "question": "Welche dieser Inseln gehört NICHT zu Spanien?",
+    "options": [
+      "Mallorca",
+      "Teneriffa",
+      "Ibiza",
+      "Korsika"
+    ],
+    "correct": 3,
+    "note": "Korsika gehört zu Frankreich."
+  },
+  {
+    "nr": 32,
+    "level": "mittel",
+    "question": "Wie viele Liter Blut hat ein erwachsener Mensch ungefähr?",
+    "options": [
+      "5",
+      "8",
+      "10",
+      "12"
+    ],
+    "correct": 0,
+    "note": "Etwa 5–6 Liter (ca. 7–8 % des Körpergewichts)."
+  },
+  {
+    "nr": 33,
+    "level": "mittel",
+    "question": "Wonach ist Silvester benannt?",
+    "options": [
+      "Nach einem römischen Kaiser",
+      "Nach Papst Silvester I.",
+      "Nach dem lateinischen Wort für „Wald“",
+      "Nach einem Hamburger Kaufmann"
+    ],
+    "correct": 1,
+    "note": "Papst Silvester I. starb am 31. Dezember 335. (Lateinisch „silva“ heißt zwar Wald – ist hier aber die Falle.)"
+  },
+  {
+    "nr": 34,
+    "level": "mittel",
+    "question": "Wie viele Zähne hat ein Erwachsener normalerweise, inklusive Weisheitszähne?",
+    "options": [
+      "24",
+      "28",
+      "30",
+      "32"
+    ],
+    "correct": 3,
+    "note": "32 (28 + 4 Weisheitszähne)."
+  },
+  {
+    "nr": 35,
+    "level": "mittel",
+    "question": "Welches Lebensmittel verdirbt bei richtiger Lagerung praktisch nie?",
+    "options": [
+      "Schokolade",
+      "Honig",
+      "Butter",
+      "Käse"
+    ],
+    "correct": 1,
+    "note": "Honig – in ägyptischen Gräbern wurde jahrtausendealter, noch genießbarer Honig gefunden."
+  },
+  {
+    "nr": 36,
+    "level": "mittel",
+    "question": "Welche Stadt war vor der Wiedervereinigung Hauptstadt der Bundesrepublik?",
+    "options": [
+      "Bonn",
+      "Frankfurt am Main",
+      "Köln",
+      "Düsseldorf"
+    ],
+    "correct": 0,
+    "note": "Bonn, 1949–1990."
+  },
+  {
+    "nr": 37,
+    "level": "mittel",
+    "question": "Welche Farbe hat die Haut eines Eisbären unter dem Fell?",
+    "options": [
+      "Weiß",
+      "Rosa",
+      "Schwarz",
+      "Grau"
+    ],
+    "correct": 2,
+    "note": "Schwarz – die Haut nimmt so mehr Wärme auf. Das Fell ist eigentlich farblos."
+  },
+  {
+    "nr": 38,
+    "level": "mittel",
+    "question": "Wofür steht die Abkürzung „WLAN“?",
+    "options": [
+      "Wide Line Access Node",
+      "Web Link And Network",
+      "Wireless Long Air Net",
+      "Wireless Local Area Network"
+    ],
+    "correct": 3,
+    "note": "Wireless Local Area Network = drahtloses lokales Netzwerk."
+  },
+  {
+    "nr": 39,
+    "level": "schwer",
+    "question": "In welchem Land beginnt das neue Jahr als Erstes?",
+    "options": [
+      "Neuseeland",
+      "Japan",
+      "Australien",
+      "Kiribati"
+    ],
+    "correct": 3,
+    "note": "Auf den Line Islands von Kiribati (UTC+14), z. B. Kiritimati."
+  },
+  {
+    "nr": 40,
+    "level": "schwer",
+    "question": "Welches Land hat – Überseegebiete mitgezählt – die meisten Zeitzonen?",
+    "options": [
+      "Russland",
+      "USA",
+      "China",
+      "Frankreich"
+    ],
+    "correct": 3,
+    "note": "Frankreich: 12 Zeitzonen (13 mit dem Antarktis-Anspruch). China hat trotz seiner Größe nur eine."
+  },
+  {
+    "nr": 41,
+    "level": "schwer",
+    "question": "Wie lange dauerte der kürzeste Krieg der Geschichte (Großbritannien gegen Sansibar, 1896)?",
+    "options": [
+      "Weniger als eine Stunde",
+      "Einen Tag",
+      "Eine Woche",
+      "Einen Monat"
+    ],
+    "correct": 0,
+    "note": "Etwa 38–45 Minuten."
+  },
+  {
+    "nr": 42,
+    "level": "schwer",
+    "question": "Wie heißt das allererste Video, das auf YouTube hochgeladen wurde (2005)?",
+    "options": [
+      "Charlie Bit My Finger",
+      "Me at the zoo",
+      "Evolution of Dance",
+      "Numa Numa"
+    ],
+    "correct": 1,
+    "note": "„Me at the zoo“, 23. April 2005, von YouTube-Mitgründer Jawed Karim."
+  },
+  {
+    "nr": 43,
+    "level": "schwer",
+    "question": "Wie viele Knochen hat ein erwachsener Mensch?",
+    "options": [
+      "186",
+      "206",
+      "226",
+      "256"
+    ],
+    "correct": 1,
+    "note": "206. Babys haben noch rund 300, die teils zusammenwachsen."
+  },
+  {
+    "nr": 44,
+    "level": "schwer",
+    "question": "Welcher Planet hat die meisten bekannten Monde?",
+    "options": [
+      "Jupiter",
+      "Uranus",
+      "Saturn",
+      "Neptun"
+    ],
+    "correct": 2,
+    "note": "Saturn, seit 2025 mit über 270 bestätigten Monden. Jupiter hat rund 100."
+  },
+  {
+    "nr": 45,
+    "level": "schwer",
+    "question": "Wie heißt das Monster in Mary Shelleys Roman „Frankenstein“?",
+    "options": [
+      "Frankenstein",
+      "Igor",
+      "Victor",
+      "Es hat keinen Namen"
+    ],
+    "correct": 3,
+    "note": "Victor Frankenstein ist der Wissenschaftler, das Geschöpf bleibt namenlos. Igor gibt es nur in späteren Verfilmungen."
+  },
+  {
+    "nr": 46,
+    "level": "schwer",
+    "question": "Was bedeutet das japanische Wort „Emoji“ wörtlich?",
+    "options": [
+      "Bild + Schriftzeichen",
+      "Gefühlszeichen",
+      "Kleines Gesicht",
+      "Lachendes Symbol"
+    ],
+    "correct": 0,
+    "note": "e (絵) = Bild, moji (文字) = Schriftzeichen. Die Ähnlichkeit zu „Emotion“ ist Zufall."
+  },
+  {
+    "nr": 47,
+    "level": "schwer",
+    "question": "Welches Lied singt man in englischsprachigen Ländern traditionell um Mitternacht an Silvester?",
+    "options": [
+      "Jingle Bells",
+      "Happy New Year (ABBA)",
+      "Auld Lang Syne",
+      "Danny Boy"
+    ],
+    "correct": 2,
+    "note": "„Auld Lang Syne“, schottisches Lied nach Robert Burns."
+  },
+  {
+    "nr": 48,
+    "level": "schwer",
+    "question": "Welches Land hat als einziges eine Nationalflagge, die nicht rechteckig ist?",
+    "options": [
+      "Nepal",
+      "Bhutan",
+      "Schweiz",
+      "Vatikanstadt"
+    ],
+    "correct": 0,
+    "note": "Nepal (zwei Wimpel übereinander). Schweiz und Vatikan sind quadratisch – also trotzdem rechteckig."
+  },
+  {
+    "nr": 49,
+    "level": "schwer",
+    "question": "Wer malte „Das Mädchen mit dem Perlenohrring“?",
+    "options": [
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Vincent van Gogh",
+      "Peter Paul Rubens"
+    ],
+    "correct": 1,
+    "note": "Johannes Vermeer, um 1665. Hängt im Mauritshuis in Den Haag."
+  },
+  {
+    "nr": 50,
+    "level": "schwer",
+    "question": "Wie viele Länder sind Mitglied der Europäischen Union (Stand Ende 2026)?",
+    "options": [
+      "25",
+      "26",
+      "27",
+      "28"
+    ],
+    "correct": 2,
+    "note": "27 – seit dem Brexit Anfang 2020 nicht mehr 28."
+  }
+]
