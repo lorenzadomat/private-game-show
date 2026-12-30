@@ -60,6 +60,17 @@
   --hero-glow: rgba(245, 196, 81, 0.55);
 }
 
+/* Das kleine „h“ von Cinzel Decorative ist ein Zierbuchstabe und liest sich
+   wie ein anderes Zeichen („EINGESCHENKT“) – Überschriften daher in Großbuchstaben. */
+[data-theme='silvester'] :is(.brand, .tv-title, .tv-hero) {
+  text-transform: uppercase;
+}
+/* Die Ziffer 1 sieht in Cinzel Decorative wie ein römisches „I“ aus. */
+[data-theme='silvester'] .podium-block {
+  font-family: var(--font);
+  font-weight: 800;
+}
+
 [data-theme='neutral'] {
   --bg: #0b1020;
   --panel: #121a2e;

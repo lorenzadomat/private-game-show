@@ -69,7 +69,7 @@ export function MuenzenHost({ s }: { s: AppState }) {
           </button>
         </div>
 
-        <h3>2. Auswerten</h3>
+        <h3 style={{ marginTop: '1.5rem' }}>2. Auswerten</h3>
         <p className="muted small">
           Teams in der Reihenfolge antippen, wie nah ihre Münze an der Kante liegt – <b>die nächste zuerst</b>. Nochmal tippen nimmt sie raus. Nicht
           angetippte Teams: Münze vom Tisch, 0 Punkte.

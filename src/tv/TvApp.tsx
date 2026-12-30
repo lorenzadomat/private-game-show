@@ -181,9 +181,13 @@ function TvStandings({ s }: { s: AppState }) {
 
 function TvFinale({ s }: { s: AppState }) {
   const rows = useStandings(s);
-  // Alle Teams auf Platz 1–3 aufs Podest (bei Gleichstand auch mehrere pro Platz): 2. links, 1. Mitte, 3. rechts.
+  // Alle Teams auf Platz 1–3 aufs Podest (bei Gleichstand auch mehrere pro Platz): Sieger in die Mitte,
+  // die übrigen abwechselnd links/rechts daneben – so steht z. B. bei zwei Zweiten je einer neben dem Sieger.
   const onPlace = (p: number) => rows.filter((r) => r.place === p);
-  const podium = [...onPlace(2), ...onPlace(1), ...onPlace(3)];
+  const left: typeof rows = [];
+  const right: typeof rows = [];
+  for (const r of [...onPlace(2), ...onPlace(3)]) (left.length <= right.length ? left : right).push(r);
+  const podium = [...left.reverse(), ...onPlace(1), ...right];
   const confetti = themeOf(s).confetti;
   return (
     <div className="tv-frame center">

@@ -148,7 +148,8 @@ export function WasserTv({ s }: { s: AppState }) {
           >
             <TeamTag team={t} />
             <span key={n ?? ''} className={`num ${n !== null ? 'pop' : 'muted'}`}>
-              {n !== null ? `${fmt(n, 1)} g` : '…'}
+              {/* Nach dem Auflösen verdrängt „gesamt“ den Hinweis – dann hier zeigen, sonst wirkt die Menge wie der Bestwert. */}
+              {revealed && overflow[t.id] ? '💦 übergelaufen' : n !== null ? `${fmt(n, 1)} g` : '…'}
             </span>
             <span className="num muted">{revealed ? `${pointsLabel(totals[t.id] ?? 0)} gesamt` : detail(round, n, !!overflow[t.id])}</span>
             <span className="badge">{revealed ? `+${points[t.id]}` : ''}</span>
