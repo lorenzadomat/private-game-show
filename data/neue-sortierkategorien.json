@@ -1,0 +1,478 @@
+[
+  {
+    "nr": 1,
+    "category": "Silvester-Essen",
+    "hint": "Platz 1 = das esse ich an Silvester am liebsten",
+    "items": [
+      {
+        "label": "🧀 Raclette",
+        "src": ""
+      },
+      {
+        "label": "🫕 Fondue",
+        "src": ""
+      },
+      {
+        "label": "🥔 Kartoffelsalat mit Würstchen",
+        "src": ""
+      },
+      {
+        "label": "🍕 Pizza bestellen",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 2,
+    "category": "Getränk um Mitternacht",
+    "hint": "Platz 1 = am liebsten",
+    "items": [
+      {
+        "label": "🍾 Sekt",
+        "src": ""
+      },
+      {
+        "label": "🍺 Bier",
+        "src": ""
+      },
+      {
+        "label": "🍹 Cocktail",
+        "src": ""
+      },
+      {
+        "label": "🥃 Shot",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 3,
+    "category": "Wo Silvester feiern?",
+    "hint": "Platz 1 = da würde ich am liebsten feiern",
+    "items": [
+      {
+        "label": "🗽 Times Square, New York",
+        "src": ""
+      },
+      {
+        "label": "🏔️ Skihütte in den Alpen",
+        "src": ""
+      },
+      {
+        "label": "🏖️ Strand in Rio",
+        "src": ""
+      },
+      {
+        "label": "🛋️ Zuhause auf der Couch",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 4,
+    "category": "Neujahrsvorsätze",
+    "hint": "Platz 1 = halte ich am längsten durch",
+    "items": [
+      {
+        "label": "🏋️ Mehr Sport",
+        "src": ""
+      },
+      {
+        "label": "🥦 Gesünder essen",
+        "src": ""
+      },
+      {
+        "label": "📵 Weniger Handy",
+        "src": ""
+      },
+      {
+        "label": "🍷 Weniger Alkohol",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 5,
+    "category": "Feuerwerk",
+    "hint": "Platz 1 = finde ich am besten",
+    "items": [
+      {
+        "label": "🚀 Raketen",
+        "src": ""
+      },
+      {
+        "label": "✨ Wunderkerzen",
+        "src": ""
+      },
+      {
+        "label": "🧨 Böller",
+        "src": ""
+      },
+      {
+        "label": "🌋 Fontänen/Vulkane",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 6,
+    "category": "Silvester-Bräuche",
+    "hint": "Platz 1 = am liebsten",
+    "items": [
+      {
+        "label": "🔮 Wachsgießen",
+        "src": ""
+      },
+      {
+        "label": "🎩 Dinner for One schauen",
+        "src": ""
+      },
+      {
+        "label": "🐷 Glücksbringer verschenken",
+        "src": ""
+      },
+      {
+        "label": "💋 Kuss um Mitternacht",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 7,
+    "category": "Um Mitternacht passiert mir …",
+    "hint": "Platz 1 = am wahrscheinlichsten",
+    "items": [
+      {
+        "label": "😴 Ich bin eingeschlafen",
+        "src": ""
+      },
+      {
+        "label": "📱 Ich filme nur das Feuerwerk",
+        "src": ""
+      },
+      {
+        "label": "🥂 Ich verschütte meinen Sekt",
+        "src": ""
+      },
+      {
+        "label": "🙈 Ich verpasse den Countdown",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 8,
+    "category": "Neujahrsmorgen",
+    "hint": "Platz 1 = so sieht mein 1. Januar am ehesten aus",
+    "items": [
+      {
+        "label": "🛌 Bis mittags schlafen",
+        "src": ""
+      },
+      {
+        "label": "🥐 Großes Katerfrühstück",
+        "src": ""
+      },
+      {
+        "label": "🏃 Neujahrslauf",
+        "src": ""
+      },
+      {
+        "label": "🤕 Kater auf der Couch",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 9,
+    "category": "Party-Musik",
+    "hint": "Platz 1 = am liebsten",
+    "items": [
+      {
+        "label": "🎤 Schlager",
+        "src": ""
+      },
+      {
+        "label": "🎧 Techno",
+        "src": ""
+      },
+      {
+        "label": "🎸 Rock",
+        "src": ""
+      },
+      {
+        "label": "🎶 Charts",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 10,
+    "category": "Partyspiele",
+    "hint": "Platz 1 = am liebsten",
+    "items": [
+      {
+        "label": "🍺 Bierpong",
+        "src": ""
+      },
+      {
+        "label": "🃏 Kartenspiele",
+        "src": ""
+      },
+      {
+        "label": "🎤 Karaoke",
+        "src": ""
+      },
+      {
+        "label": "🕺 Tanzen",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 11,
+    "category": "Was nervt an Silvester?",
+    "hint": "Platz 1 = nervt am meisten",
+    "items": [
+      {
+        "label": "🧨 Böller-Knallerei auf der Straße",
+        "src": ""
+      },
+      {
+        "label": "🚕 Kein Taxi nach Hause",
+        "src": ""
+      },
+      {
+        "label": "💸 Teurer Eintritt",
+        "src": ""
+      },
+      {
+        "label": "🗑️ Müll am Neujahrsmorgen",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 12,
+    "category": "Glücksbringer",
+    "hint": "Platz 1 = mein liebster Glücksbringer",
+    "items": [
+      {
+        "label": "🐷 Schwein",
+        "src": ""
+      },
+      {
+        "label": "🍀 Kleeblatt",
+        "src": ""
+      },
+      {
+        "label": "🧹 Schornsteinfeger",
+        "src": ""
+      },
+      {
+        "label": "🐞 Marienkäfer",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 13,
+    "category": "Urlaub 2027",
+    "hint": "Platz 1 = da will ich 2027 am liebsten hin",
+    "items": [
+      {
+        "label": "🏝️ Strandurlaub",
+        "src": ""
+      },
+      {
+        "label": "🏙️ Städtetrip",
+        "src": ""
+      },
+      {
+        "label": "⛺ Camping/Festival",
+        "src": ""
+      },
+      {
+        "label": "🎿 Skiurlaub",
+        "src": ""
+      },
+      {
+        "label": "🚢 Kreuzfahrt",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 14,
+    "category": "Das Wichtigste 2026",
+    "hint": "Platz 1 = war mir 2026 am wichtigsten",
+    "items": [
+      {
+        "label": "❤️ Freunde & Familie",
+        "src": ""
+      },
+      {
+        "label": "✈️ Reisen",
+        "src": ""
+      },
+      {
+        "label": "🎉 Partys",
+        "src": ""
+      },
+      {
+        "label": "💼 Job/Uni",
+        "src": ""
+      },
+      {
+        "label": "🛋️ Ruhe & Erholung",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 15,
+    "category": "Silvester-Snacks",
+    "hint": "Platz 1 = am liebsten",
+    "items": [
+      {
+        "label": "🍿 Chips",
+        "src": ""
+      },
+      {
+        "label": "🥨 Salzstangen",
+        "src": ""
+      },
+      {
+        "label": "🍫 Schokolade",
+        "src": ""
+      },
+      {
+        "label": "🍩 Berliner",
+        "src": ""
+      },
+      {
+        "label": "🧆 Fingerfood",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 16,
+    "category": "Silvester-Outfit",
+    "hint": "Platz 1 = so feiere ich am liebsten",
+    "items": [
+      {
+        "label": "✨ Glitzer & Pailletten",
+        "src": ""
+      },
+      {
+        "label": "🤵 Schick in Anzug/Kleid",
+        "src": ""
+      },
+      {
+        "label": "👕 Jogginghose",
+        "src": ""
+      },
+      {
+        "label": "🎭 Mottokostüm",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 17,
+    "category": "Um 3 Uhr nachts bin ich …",
+    "hint": "Platz 1 = am wahrscheinlichsten",
+    "items": [
+      {
+        "label": "🕺 Noch auf der Tanzfläche",
+        "src": ""
+      },
+      {
+        "label": "😴 Längst im Bett",
+        "src": ""
+      },
+      {
+        "label": "💬 In tiefgründigen Gesprächen",
+        "src": ""
+      },
+      {
+        "label": "🍟 Am Kühlschrank auf Snack-Suche",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 18,
+    "category": "Serien",
+    "hint": "Platz 1 = am liebsten",
+    "items": [
+      {
+        "label": "🐉 Game of Thrones",
+        "src": ""
+      },
+      {
+        "label": "🧪 Breaking Bad",
+        "src": ""
+      },
+      {
+        "label": "☕ Friends",
+        "src": ""
+      },
+      {
+        "label": "🔦 Stranger Things",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 19,
+    "category": "Superkräfte",
+    "hint": "Platz 1 = hätte ich am liebsten",
+    "items": [
+      {
+        "label": "🕰️ Zeitreisen",
+        "src": ""
+      },
+      {
+        "label": "🦸 Fliegen",
+        "src": ""
+      },
+      {
+        "label": "👻 Unsichtbar sein",
+        "src": ""
+      },
+      {
+        "label": "🧠 Gedanken lesen",
+        "src": ""
+      }
+    ]
+  },
+  {
+    "nr": 20,
+    "category": "Katerfood am Neujahrstag",
+    "hint": "Platz 1 = am liebsten",
+    "items": [
+      {
+        "label": "🥙 Döner",
+        "src": ""
+      },
+      {
+        "label": "🍔 Burger",
+        "src": ""
+      },
+      {
+        "label": "🍕 Pizza",
+        "src": ""
+      },
+      {
+        "label": "🌭 Currywurst-Pommes",
+        "src": ""
+      },
+      {
+        "label": "🥐 Brötchen-Frühstück",
+        "src": ""
+      }
+    ]
+  }
+]

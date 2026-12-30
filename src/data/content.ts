@@ -232,6 +232,35 @@ const defaultSortRounds: SortRound[] = [
   { category: 'Fortbewegung', hint: 'Platz 1 = am liebsten', items: ['Fahrrad', 'Auto', 'Zug', 'Flugzeug'].map(item) },
 ];
 
+// ---------- A, B, C oder D? ----------
+
+export interface QuizQuestion {
+  question: string;
+  /** Immer vier Antworten: A, B, C, D. */
+  options: string[];
+  /** Index der richtigen Antwort (0 = A … 3 = D). */
+  correct: number;
+  /** Nur für die Spielleitung sichtbar (z. B. Quelle oder Hintergrund). */
+  note?: string;
+  /** Reservefrage: zählt auf dem TV nicht bei „Frage x von y“ mit und erscheint dort als „Zusatzfrage“. */
+  backup?: boolean;
+}
+
+const defaultQuizQuestions: QuizQuestion[] = [
+  {
+    question: 'In welchem Land isst man um Mitternacht zu jedem Glockenschlag eine Weintraube?',
+    options: ['Frankreich', 'Spanien', 'Schweden', 'Polen'],
+    correct: 1,
+    note: 'Beispielfrage – unter 🛠 Inhalte ersetzen',
+  },
+  {
+    question: 'Welcher Sketch läuft in Deutschland jedes Jahr an Silvester im Fernsehen?',
+    options: ['Mr. Bean', 'Dinner for One', 'Monty Python', 'Ekel Alfred'],
+    correct: 1,
+    note: 'Beispielfrage – unter 🛠 Inhalte ersetzen',
+  },
+];
+
 // ---------- Gesamter Inhalt ----------
 
 export interface Content {
@@ -244,6 +273,7 @@ export interface Content {
   minuteTargets: number[];
   waterRounds: WaterRoundContent[];
   sortRounds: SortRound[];
+  quizQuestions: QuizQuestion[];
   settings: {
     top30RoundsPerRanking: number;
     pictureSeconds: number;
@@ -260,6 +290,7 @@ export function defaultContent(): Content {
     minuteTargets: [30, 60, 90],
     waterRounds: defaultWaterRounds,
     sortRounds: defaultSortRounds,
+    quizQuestions: defaultQuizQuestions,
     settings: { top30RoundsPerRanking: 3, pictureSeconds: 30 },
   });
 }
@@ -279,6 +310,7 @@ export function normalizeContent(raw: unknown): Content {
     minuteTargets: arr(c.minuteTargets, d.minuteTargets),
     waterRounds: arr(c.waterRounds, d.waterRounds),
     sortRounds: arr(c.sortRounds, d.sortRounds),
+    quizQuestions: arr(c.quizQuestions, d.quizQuestions),
     settings: { ...d.settings, ...(c.settings ?? {}) },
   };
 }

@@ -3,3 +3,7 @@ dist
 .DS_Store
 .playwright-mcp
 .idea
+
+# Ausgabe des Bildgenerators
+scripts/sortbilder/out/
+scripts/sortbilder/__pycache__/

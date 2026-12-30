@@ -60,6 +60,17 @@
   --hero-glow: rgba(245, 196, 81, 0.55);
 }
 
+/* Das kleine „h“ von Cinzel Decorative ist ein Zierbuchstabe und liest sich
+   wie ein anderes Zeichen („EINGESCHENKT“) – Überschriften daher in Großbuchstaben. */
+[data-theme='silvester'] :is(.brand, .tv-title, .tv-hero) {
+  text-transform: uppercase;
+}
+/* Die Ziffer 1 sieht in Cinzel Decorative wie ein römisches „I“ aus. */
+[data-theme='silvester'] .podium-block {
+  font-family: var(--font);
+  font-weight: 800;
+}
+
 [data-theme='neutral'] {
   --bg: #0b1020;
   --panel: #121a2e;
@@ -1605,6 +1616,7 @@ input[data-dirty] {
 }
 .game-card.selected .check {
   color: var(--accent);
+}
 
 /* ---------- Münzen stoßen ---------- */
 .push-order {
@@ -1627,7 +1639,7 @@ input[data-dirty] {
 }
 .push-order li.current {
   background: var(--panel-2);
-  outline: 1px solid var(--orange);
+  outline: 1px solid var(--accent);
 }
 
 /* ---------- Gleich sortiert ---------- */
@@ -1671,7 +1683,7 @@ input[data-dirty] {
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: var(--orange);
+  background: var(--accent);
   color: #000;
   font-weight: 800;
   font-size: 1.4em;
@@ -1745,9 +1757,129 @@ input.invalid {
   border-radius: 8px;
 }
 .image-slot.drop {
-  outline: 2px dashed var(--orange);
+  outline: 2px dashed var(--accent);
 }
 .small-thumb {
   width: 100%;
   aspect-ratio: 4 / 3;
+}
+
+/* ---------- A, B, C oder D? ---------- */
+
+.quiz-options {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.8rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+.quiz-options li {
+  padding: 0.4em 0.7em;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.quiz-options li.correct {
+  border: 1px dashed var(--green);
+  background: color-mix(in srgb, var(--green) 12%, transparent);
+}
+.team-input.quiz-input {
+  grid-template-columns: 200px auto minmax(0, 1fr);
+}
+.quiz-choice {
+  display: inline-flex;
+  gap: 0.35rem;
+}
+.quiz-choice button {
+  min-width: 2.6em;
+  font-weight: 800;
+}
+
+.tv-quiz {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8em;
+  width: min(100%, 56em);
+}
+.tv-quiz-option {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  padding: 0.6em 0.9em;
+  border-radius: 0.8em;
+  background: var(--panel);
+  border: 3px solid var(--line);
+  text-align: left;
+  transition: opacity 0.3s, border-color 0.3s, background 0.3s;
+}
+.tv-quiz-option.correct {
+  border-color: var(--green);
+  background: color-mix(in srgb, var(--green) 22%, var(--panel));
+}
+.tv-quiz-option.wrong {
+  opacity: 0.4;
+}
+.tv-quiz-label {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  font-size: 1.6em;
+  font-weight: 700;
+}
+.tv-quiz-letter {
+  flex: none;
+  width: 1.7em;
+  height: 1.7em;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--bg, #000);
+  font-weight: 800;
+}
+.tv-quiz-option.correct .tv-quiz-letter {
+  background: var(--green);
+}
+.tv-quiz-text {
+  flex: 1;
+}
+.tv-quiz-check {
+  color: var(--green);
+  font-size: 1.2em;
+}
+.tv-quiz-teams {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  min-height: 2.2em;
+}
+.tv-quiz-teams .chip {
+  font-size: 1em;
+}
+.tv-sub.small {
+  font-size: 1.1em;
+  align-self: center;
+}
+
+/* Inhalte: Quizfragen */
+.quiz-edit-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4rem;
+  margin: 0.5rem 0;
+}
+.quiz-edit-option {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.4rem;
+  border: 1px solid transparent;
+  border-radius: 8px;
+}
+.quiz-edit-option.correct {
+  border-color: var(--green);
+  background: color-mix(in srgb, var(--green) 10%, transparent);
+}
+.quiz-edit-option input:not([type='radio']) {
+  flex: 1;
 }

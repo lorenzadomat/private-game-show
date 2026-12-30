@@ -1,6 +1,343 @@
 {
   "rankings": [
     {
+      "id": "google-suchbegriffe-2026",
+      "title": "Die meistgesuchten Begriffe bei Google in Deutschland (Stand September 2026)",
+      "source": "seo-blogger.net, 'Liste der Top 100 Suchbegriffe auf Google [September 2026]' (aktualisiert 08.09.2026), Daten: Ahrefs-Schätzung Suchen pro Monat, ungefiltert: https://seo-blogger.net/top-100-suchbegriffe-google/ – Bereinigung: Varianten desselben Begriffs zusammengefasst (Platz der besten Variante), alle Fußball-Begriffe = 'Fußball', alle Porno-Begriffe/-Seiten = 'Porno', jedes Google-Produkt einzeln (Google Übersetzer gehört zu 'Übersetzer'), eBay und Kleinanzeigen getrennt. Gleichstand DHL/Check24 (je 2,31 Mio.) nach Tabellenreihenfolge.",
+      "verified": true,
+      "entries": [
+        "ChatGPT|chat gpt|chatgpt",
+        "Amazon",
+        "YouTube|You Tube",
+        "Porno|Pornhub|Porn Hub|Porn|Pornos|xHamster|XNXX|XXX",
+        "Übersetzer|Uebersetzer|Translate|Google Übersetzer|Google Translate|Englisch Deutsch|Englisch-Deutsch",
+        "Fußball|Fussball|Bundesliga|2. Bundesliga|1. Bundesliga|Bundesliga Tabelle|Bundesliga Spiele|WM|Fußball-WM|Fussball-WM|WM 2026|Weltmeisterschaft|Fußball-Weltmeisterschaft|Champions League|Kicker|Premier League|Eintracht Frankfurt|DFB Pokal|DFB-Pokal|BVB|Borussia Dortmund|VfB Stuttgart|Fußball heute|WM Spielplan|WM Spiele",
+        "Bild|Bild Zeitung|Bild.de|Bildzeitung",
+        "Wetter|Wetter Berlin|Wetter morgen",
+        "Google Maps|Maps",
+        "Google",
+        "ntv|n-tv|n tv",
+        "Facebook",
+        "WhatsApp|WhatsApp Web|Whats App",
+        "Nachrichten|News",
+        "TV-Programm|TV Programm|Fernsehprogramm|Fernsehprogramm heute|TV Programm heute",
+        "PayPal|Paypal",
+        "Gmail|Google Mail",
+        "DeepL|Deepl",
+        "Speedtest|Speed Test",
+        "Zalando",
+        "Bitcoin|Bitcoin Kurs",
+        "Kleinanzeigen|eBay Kleinanzeigen|Ebay Kleinanzeigen",
+        "mobile.de|mobile|mobile de",
+        "t-online|t online|tonline",
+        "eBay|ebay",
+        "Temu",
+        "DHL|DHL Sendungsverfolgung|Sendungsverfolgung",
+        "Check24|Check 24",
+        "Ukraine",
+        "NV Casino",
+        "Lidl|Lidl Prospekt",
+        "Deutsche Bahn|DB|Bahn",
+        "IKEA|Ikea",
+        "MediaMarkt|Media Markt",
+        "TikTok|Tik Tok",
+        "GMX|GMX Login",
+        "Roblox",
+        "Trump|Donald Trump",
+        "Poki",
+        "Jysk|Dänisches Bettenlager",
+        "Netflix",
+        "Iran",
+        "Booking|Booking.com",
+        "Canva",
+        "Rossmann",
+        "ARD Mediathek|ARD",
+        "Joyclub",
+        "iPhone 17|iPhone",
+        "ZDF Mediathek|ZDF",
+        "Otto",
+        "Pinterest",
+        "Skyscanner",
+        "Etsy",
+        "Brutto-Netto-Rechner|Brutto Netto Rechner",
+        "LinkedIn|Linkedin"
+      ]
+    },
+    {
+      "id": "bierkonsum-2024",
+      "title": "Bierkonsum pro Kopf nach Ländern 2024 (Kirin Holdings, Dez. 2025)",
+      "source": "Kirin Holdings, 'Global Beer Consumption by Country in 2024', Pressemitteilung vom 22.12.2025, Tabelle 3 (Liter pro Kopf, 35 Plätze): https://www.kirinholdings.com/en/newsroom/release/2025/1222_01.pdf – Namibia und Russland je 66,1 l, Reihenfolge laut Kirin (26/27). Weitere Plätze laut Kirin: Südkorea 48, Japan 56, Philippinen 81, Indien 102; alle anderen Länder nicht unter den Top 35.",
+      "verified": true,
+      "entries": [
+        "Tschechien|Tschechische Republik|Tschechei",
+        "Litauen",
+        "Österreich",
+        "Irland|Republik Irland",
+        "Kroatien",
+        "Estland",
+        "Spanien",
+        "Slowenien",
+        "Rumänien",
+        "Deutschland",
+        "Panama",
+        "Mexiko",
+        "Polen",
+        "Bulgarien",
+        "Slowakei|Slowakische Republik",
+        "Gabun|Gabon",
+        "Lettland",
+        "Südafrika",
+        "Ungarn",
+        "Bosnien und Herzegowina|Bosnien-Herzegowina|Bosnien",
+        "Brasilien",
+        "Finnland",
+        "Portugal",
+        "Großbritannien|Vereinigtes Königreich|UK|England",
+        "Niederlande|Holland",
+        "Namibia",
+        "Russland|Russische Föderation",
+        "Serbien",
+        "USA|Vereinigte Staaten|Amerika|Vereinigte Staaten von Amerika",
+        "Australien",
+        "Puerto Rico",
+        "Dänemark",
+        "Belgien",
+        "Norwegen",
+        "Laos"
+      ]
+    },
+    {
+      "id": "weltstaedte-un-2025",
+      "title": "Die größten Städte der Welt 2025 (UN World Urbanization Prospects 2025)",
+      "source": "UN DESA, World Urbanization Prospects 2025, File 18 'The 100 Largest Cities Ranked by Population Size', Jahr 2025: https://population.un.org/wup/assets/Download/Cities/WUP2025-F18-DEGURBA-100_Largest_Cities.xlsx – Stadtabgrenzung nach UN-Methode 'Degree of Urbanisation' (zusammenhängend dicht bebautes Gebiet, unabhängig von Verwaltungsgrenzen). Achtung: Die Wikipedia-Spalte 'UN 2025' lässt Luanda (Platz 28) aus und ist ab Platz 28 verschoben.",
+      "verified": true,
+      "entries": [
+        "Jakarta|Djakarta",
+        "Dhaka|Dacca|Dakka",
+        "Tokio|Tokyo",
+        "Neu-Delhi|Delhi|New Delhi",
+        "Shanghai|Schanghai",
+        "Guangzhou|Kanton|Canton",
+        "Kairo|Cairo",
+        "Manila",
+        "Kalkutta|Kolkata",
+        "Seoul",
+        "Karatschi|Karachi",
+        "Mumbai|Bombay",
+        "São Paulo|Sao Paulo",
+        "Bangkok",
+        "Mexiko-Stadt|Mexico City|Mexiko City|Ciudad de México",
+        "Peking|Beijing",
+        "Lahore",
+        "Istanbul",
+        "Moskau|Moscow|Moskva",
+        "Ho-Chi-Minh-Stadt|Saigon|Ho Chi Minh City",
+        "Buenos Aires",
+        "New York|New York City|NYC",
+        "Shenzhen",
+        "Bengaluru|Bangalore",
+        "Osaka",
+        "Lagos",
+        "Los Angeles|LA",
+        "Luanda",
+        "Chennai|Madras",
+        "Kinshasa",
+        "Bogotá|Bogota",
+        "Lima",
+        "London",
+        "Hajipur",
+        "Rio de Janeiro|Rio",
+        "Paris",
+        "Hyderabad",
+        "Teheran|Tehran",
+        "Taipeh|Taipei",
+        "Bandung",
+        "Kuala Lumpur",
+        "Daressalam|Dar es Salaam",
+        "Suzhou",
+        "Ahmedabad",
+        "Hangzhou",
+        "Wuhan",
+        "Tianjin",
+        "Alexandria",
+        "Nagoya",
+        "Johannesburg"
+      ]
+    },
+    {
+      "id": "lebensmittel-welt-2024",
+      "title": "Die meistgegessenen Lebensmittel der Welt (FAO-Ernährungsbilanz 2024, kg pro Kopf, ohne Getränke)",
+      "source": "FAOSTAT Food Balance Sheets (FBS), Welt, Jahr 2024, 'Food supply quantity (kg/capita/yr)', Datenstand Dez. 2025: https://www.fao.org/faostat/en/#data/FBS – Hausregeln: nur Einzelposten (Summen- und Resteposten wie 'Gemüse, sonstiges' gestrichen, daher zählen Karotte, Kohl, Gurke usw. 0); Fisch und Meeresfrüchte = ein Eintrag; verarbeitete Produkte zählen als Grundnahrungsmittel (Brot/Mehl/Nudeln = Weizen, Käse/Joghurt = Milch, Pommes = Kartoffel, Tofu = Sojabohne); ohne Getränke (Bier, Wein, Spirituosen, Tee, Kaffee). Knappe Plätze (12/13, 23/24, 32/33) nach Gesamttonnen entschieden.",
+      "verified": true,
+      "entries": [
+        "Milch|Milchprodukte|Käse|Joghurt|Quark",
+        "Reis",
+        "Weizen|Brot|Mehl|Nudeln|Pasta|Weizenmehl",
+        "Kartoffel|Kartoffeln|Pommes|Pommes frites",
+        "Maniok|Cassava|Yuca|Kassava",
+        "Tomate|Tomaten|Ketchup",
+        "Fisch|Meeresfrüchte|Fische",
+        "Zucker",
+        "Geflügel|Hähnchen|Huhn|Hühnchen|Hühnerfleisch|Pute",
+        "Mais|Tortilla|Popcorn",
+        "Schweinefleisch|Schwein",
+        "Banane|Bananen",
+        "Orange|Orangen|Apfelsine|Mandarine|Mandarinen",
+        "Zwiebel|Zwiebeln",
+        "Ei|Eier",
+        "Apfel|Äpfel",
+        "Rindfleisch|Rind",
+        "Süßkartoffel|Süßkartoffeln",
+        "Yams|Yamswurzel",
+        "Weintraube|Weintrauben|Trauben",
+        "Kochbanane|Kochbananen",
+        "Nüsse|Nuss|Mandel|Mandeln|Walnuss|Walnüsse|Cashew|Cashewnüsse|Haselnuss|Haselnüsse",
+        "Ananas",
+        "Sorghum|Sorghumhirse",
+        "Erdnuss|Erdnüsse",
+        "Sojaöl",
+        "Kokosnuss|Kokos",
+        "Algen|Seetang",
+        "Bohnen|getrocknete Bohnen",
+        "Zitrone|Zitronen|Limette|Limetten",
+        "Palmöl",
+        "Hirse",
+        "Innereien",
+        "Zuckerrohr",
+        "Schaffleisch|Ziegenfleisch|Lamm|Lammfleisch|Schaf|Ziege",
+        "Sojabohne|Sojabohnen|Soja|Tofu|Sojamilch",
+        "Sonnenblumenöl",
+        "Butter|Ghee",
+        "Gerste",
+        "Schmalz|Talg|Tierfett"
+      ]
+    },
+    {
+      "id": "gemuese-deutschland-2025",
+      "title": "Das meistgeerntete Gemüse in Deutschland 2025 (Destatis, Tonnen)",
+      "source": "Statistisches Bundesamt (Destatis), Gemüseerhebung 2025, GENESIS 41215-0002 (Freiland) + 41215-0003 (unter Glas/Folie), Stand 20.11.2026: https://genesis.destatis.de/datenbank/online/statistic/41215/table/41215-0002 – Hausregeln: Freiland und Gewächshaus addiert; Einlege- und Salatgurken = Gurke; 'Salat' allein zählt nicht (Sorte nennen); Zwiebel = Speisezwiebel, Frühlingszwiebel eigener Eintrag; 'Sonstige' gestrichen; geheim gehaltene Arten (Chicorée, Fenchel, Meerrettich, Petersilie, Schnittlauch) zählen nicht; Tomate nur Gewächshausmenge (Freiland geheim). Kartoffeln und Erdbeeren gehören nicht zur Gemüseerhebung.",
+      "verified": true,
+      "entries": [
+        "Zwiebel|Zwiebeln|Speisezwiebel|Schalotte",
+        "Möhre|Möhren|Karotte|Karotten|Mohrrübe|Mohrrüben",
+        "Weißkohl|Weißkraut|Weisskohl",
+        "Gurke|Gurken|Salatgurke|Gewürzgurke|Einlegegurke",
+        "Rote Bete|Rote Beete|Rote Rübe",
+        "Rotkohl|Blaukraut|Rotkraut",
+        "Eisbergsalat|Eissalat|Eisberg",
+        "Kürbis|Speisekürbis|Kürbisse",
+        "Tomate|Tomaten",
+        "Spargel",
+        "Porree|Lauch",
+        "Frühlingszwiebel|Frühlingszwiebeln|Lauchzwiebel|Bundzwiebel",
+        "Blumenkohl",
+        "Knollensellerie|Sellerie",
+        "Spinat",
+        "Radieschen|Radies",
+        "Zucchini",
+        "Romanasalat|Römersalat|Romana",
+        "Kohlrabi",
+        "Brokkoli|Broccoli",
+        "Chinakohl",
+        "Grüne Bohnen|Bohnen|Buschbohnen|Stangenbohnen",
+        "Kopfsalat",
+        "Wirsing",
+        "Lollo|Lollo Rosso|Lollo Bianco",
+        "Rettich",
+        "Rhabarber",
+        "Grünkohl",
+        "Zuckermais|Mais",
+        "Erbsen|Frischerbsen",
+        "Paprika",
+        "Staudensellerie|Stangensellerie",
+        "Eichblattsalat",
+        "Endiviensalat|Endivie",
+        "Feldsalat",
+        "Rucola",
+        "Rosenkohl",
+        "Radicchio",
+        "Dicke Bohnen|Ackerbohnen|Saubohnen"
+      ]
+    },
+    {
+      "id": "dosb-vereinsmitglieder-2026",
+      "title": "Die Sportarten mit den meisten Vereinsmitgliedern in Deutschland (DOSB-Bestandserhebung 2026)",
+      "source": "DOSB, Bestandserhebung 2026 (Fassung 10.11.2026, Stichtag 01.01.2026), S. 14 'Rangliste 2026 aller Spitzenverbände' (70 Verbände, olympisch und nichtolympisch, keine Gleichstände): https://cdn.dosb.de/Relaunch_2024/DOSB/Dokumente/Bestandserhebung/2026/Bestandserhebung_2026.pdf – gegen die Einzeltabellen S. 7 und S. 10 geprüft. Hausregeln: Es zählen Vereinsmitglieder je Spitzenverband (DAV, DLRG und Behindertensport sind Spitzenverbände und zählen); 'Verbände mit besonderen Aufgaben' (DJK, Betriebssport usw.) sind nicht enthalten. Moderner Fünfkampf (22) ist laut DOSB korrekt (B-Zahlen der Landessportbünde).",
+      "verified": true,
+      "entries": [
+        "Fußball|Fussball|Soccer|DFB",
+        "Turnen|Gymnastik|Turnerbund|Geräteturnen",
+        "Deutscher Alpenverein|Alpenverein|DAV|Bergsteigen|Klettern|Bouldern",
+        "Tennis",
+        "Schützen|Schießsport|Sportschießen|Bogenschießen|Schießen",
+        "Leichtathletik|Athletik|Laufsport",
+        "Handball",
+        "Golf",
+        "Reiten|Pferdesport|Reitsport|Springreiten|Dressur",
+        "DLRG|Lebensrettung|Rettungsschwimmen",
+        "Schwimmen|Schwimmsport",
+        "Tischtennis|Pingpong",
+        "Ski|Skifahren|Skisport|Skilanglauf|Langlauf|Biathlon",
+        "Behindertensport|Parasport|Rehasport|DBS",
+        "Volleyball|Beachvolleyball",
+        "Basketball",
+        "Tanzen|Tanzsport|Gesellschaftstanz",
+        "Segeln|Segelsport",
+        "Badminton|Federball",
+        "Radsport|Radfahren|Radrennen|Mountainbike|BMX|Fahrrad",
+        "Karate",
+        "Moderner Fünfkampf|Fünfkampf|Pentathlon",
+        "Judo",
+        "Kanu|Kanusport|Kajak|Paddeln",
+        "Motoryacht|Motorbootsport|Motorboot",
+        "Schach|Chess",
+        "Boxen|Boxsport|Amateurboxen",
+        "Hockey|Feldhockey",
+        "Rudern|Rudersport",
+        "Ringen|Ringkampf",
+        "American Football|Football",
+        "Luftsport|Segelfliegen|Fliegen",
+        "Triathlon",
+        "Taekwondo",
+        "Kegeln|Bowling",
+        "Sporttauchen|Tauchen",
+        "Ju-Jutsu|Jiu-Jitsu|Jiu Jitsu",
+        "Rollsport|Inlineskaten|Inliner|Rollschuh|Rollschuhlaufen",
+        "Cheerleading",
+        "Dart|Darts",
+        "Snowboard|Snowboarden",
+        "Kickboxen",
+        "Billard",
+        "Boule|Boccia|Pétanque|Petanque",
+        "Eishockey",
+        "Baseball|Softball",
+        "Special Olympics",
+        "Fechten",
+        "Eisstockschießen|Eisstock",
+        "Eislaufen|Eiskunstlauf|Schlittschuhlaufen",
+        "Motorsport|DMSB",
+        "Gewichtheben",
+        "Rugby",
+        "Kraftdreikampf|Powerlifting",
+        "Floorball|Unihockey",
+        "Rasenkraftsport|Tauziehen",
+        "Sportakrobatik|Akrobatik",
+        "Fallschirmsport|Fallschirmspringen",
+        "Frisbee|Ultimate|Ultimate Frisbee",
+        "Squash",
+        "Minigolf",
+        "Gehörlosensport",
+        "Bob|Rodeln|Skeleton|Schlittensport",
+        "Cricket",
+        "Lacrosse",
+        "Wellenreiten|Surfen",
+        "Wasserski|Wakeboard",
+        "Eisschnelllauf|Shorttrack",
+        "Curling",
+        "Skibob"
+      ]
+    },
+    {
       "id": "staedte",
       "title": "Größte Städte Deutschlands nach Einwohnern (Stand 31.12.2025)",
       "source": "Statistisches Bundesamt (Destatis), fortgeschriebene amtliche Einwohnerzahlen auf Basis Zensus 2022, Stichtag 31.12.2025 (GENESIS 12411-0015), übernommen aus de.wikipedia 'Liste der Großstädte in Deutschland', Spalte 2025 (Revision 270897336 vom 30.09.2026, abgerufen 29.10.2026): https://de.wikipedia.org/wiki/Liste_der_Gro%C3%9Fst%C3%A4dte_in_Deutschland – Primärquelle: https://www-genesis.destatis.de/datenbank/online/table/12411-0015",
@@ -713,5 +1050,303 @@
   "settings": {
     "top30RoundsPerRanking": 3,
     "pictureSeconds": 10
-  }
+  },
+  "quizQuestions": [
+    {
+      "question": "Wie heißt der Schneemann in „Die Eiskönigin“?",
+      "options": [
+        "Olaf",
+        "Sven",
+        "Kristoff",
+        "Hans"
+      ],
+      "correct": 0,
+      "note": "Sven ist das Rentier, Kristoff der Eislieferant, Hans der Bösewicht."
+    },
+    {
+      "question": "Welche Zahl liegt auf einem normalen Spielwürfel der 5 gegenüber?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "correct": 1,
+      "note": "Gegenüberliegende Seiten ergeben zusammen immer 7 – also 2."
+    },
+    {
+      "question": "Wie viele Spieler der verteidigenden Mannschaft stehen beim Baseball gleichzeitig auf dem Feld?",
+      "options": [
+        "7",
+        "9",
+        "10",
+        "11"
+      ],
+      "correct": 1,
+      "note": "9: Pitcher, Catcher, 4 Infielder, 3 Outfielder."
+    },
+    {
+      "question": "Wie heißt die Hauptstadt von Australien?",
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
+      ],
+      "correct": 2,
+      "note": "Canberra – nicht Sydney."
+    },
+    {
+      "question": "Welches Musikvideo knackte 2012 als erstes auf YouTube die Marke von 1 Milliarde Aufrufen?",
+      "options": [
+        "Gangnam Style",
+        "Baby (Justin Bieber)",
+        "Despacito",
+        "Call Me Maybe"
+      ],
+      "correct": 0,
+      "note": "PSY, Dezember 2012. Despacito kam erst 2017."
+    },
+    {
+      "question": "Wonach ist Silvester benannt?",
+      "options": [
+        "Nach einem römischen Kaiser",
+        "Nach Papst Silvester I.",
+        "Nach dem lateinischen Wort für „Wald“",
+        "Nach einem Hamburger Kaufmann"
+      ],
+      "correct": 1,
+      "note": "Papst Silvester I. starb am 31. Dezember 335. (Lateinisch „silva“ heißt zwar Wald – ist hier aber die Falle.)"
+    },
+    {
+      "question": "In welchem Jahr landete der erste Mensch auf dem Mond?",
+      "options": [
+        "1959",
+        "1964",
+        "1966",
+        "1969"
+      ],
+      "correct": 3,
+      "note": "20. Juli 1969, Apollo 11 mit Neil Armstrong."
+    },
+    {
+      "question": "In welchem Land beginnt das neue Jahr als Erstes?",
+      "options": [
+        "Neuseeland",
+        "Japan",
+        "Australien",
+        "Kiribati"
+      ],
+      "correct": 3,
+      "note": "Auf den Line Islands von Kiribati (UTC+14), z. B. Kiritimati."
+    },
+    {
+      "question": "In welchem Land wurde das Feuerwerk erfunden?",
+      "options": [
+        "China",
+        "Indien",
+        "Italien",
+        "Persien"
+      ],
+      "correct": 0,
+      "note": "In China, wohl vor über 1.000 Jahren – mit Schwarzpulver."
+    },
+    {
+      "question": "Wo wurde die Pizza Hawaii erfunden?",
+      "options": [
+        "Hawaii (USA)",
+        "Italien",
+        "Australien",
+        "Kanada"
+      ],
+      "correct": 3,
+      "note": "1962 in Kanada, von Sam Panopoulos in Chatham (Ontario)."
+    },
+    {
+      "question": "Wie viele Sterne hat die Flagge der Europäischen Union?",
+      "options": [
+        "12",
+        "15",
+        "27",
+        "28"
+      ],
+      "correct": 0,
+      "note": "12 – die Zahl steht für Vollkommenheit, nicht für die Anzahl der Länder.",
+      "backup": true
+    },
+    {
+      "question": "Wie viele Knochen hat ein erwachsener Mensch?",
+      "options": [
+        "186",
+        "206",
+        "226",
+        "256"
+      ],
+      "correct": 1,
+      "note": "206. Babys haben noch rund 300, die teils zusammenwachsen.",
+      "backup": true
+    },
+    {
+      "question": "Wie viele Länder sind Mitglied der Europäischen Union (Stand Ende 2026)?",
+      "options": [
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "correct": 2,
+      "note": "27 – seit dem Brexit Anfang 2020 nicht mehr 28.",
+      "backup": true
+    },
+    {
+      "question": "Wie lange braucht das Licht der Sonne bis zur Erde?",
+      "options": [
+        "Etwa 8 Sekunden",
+        "Etwa 8 Minuten",
+        "Etwa 8 Stunden",
+        "Etwa 8 Tage"
+      ],
+      "correct": 1,
+      "note": "Rund 8 Minuten und 20 Sekunden.",
+      "backup": true
+    }
+  ],
+  "sortRounds": [
+    {
+      "category": "Silvester-Essen",
+      "hint": "Platz 1 = das esse ich an Silvester am liebsten",
+      "items": [
+        {
+          "label": "Raclette",
+          "src": "/api/images/sort-raclette.png"
+        },
+        {
+          "label": "Fondue",
+          "src": "/api/images/sort-fondue.png"
+        },
+        {
+          "label": "Kartoffelsalat mit Würstchen",
+          "src": "/api/images/sort-kartoffelsalat.png"
+        },
+        {
+          "label": "Pizza bestellen",
+          "src": "/api/images/sort-pizza-bestellen.png"
+        }
+      ]
+    },
+    {
+      "category": "Neujahrsvorsätze",
+      "hint": "Platz 1 = halte ich am längsten durch",
+      "items": [
+        {
+          "label": "Mehr Sport",
+          "src": "/api/images/sort-sport.png"
+        },
+        {
+          "label": "Gesünder essen",
+          "src": "/api/images/sort-gesund.png"
+        },
+        {
+          "label": "Weniger Handy",
+          "src": "/api/images/sort-handy.png"
+        },
+        {
+          "label": "Weniger Alkohol",
+          "src": "/api/images/sort-alkohol.png"
+        }
+      ]
+    },
+    {
+      "category": "Party-Musik",
+      "hint": "Platz 1 = am liebsten",
+      "items": [
+        {
+          "label": "Schlager",
+          "src": "/api/images/sort-schlager.png"
+        },
+        {
+          "label": "Techno",
+          "src": "/api/images/sort-techno.png"
+        },
+        {
+          "label": "Rock",
+          "src": "/api/images/sort-rock.png"
+        },
+        {
+          "label": "Charts",
+          "src": "/api/images/sort-charts.png"
+        }
+      ]
+    },
+    {
+      "category": "Urlaub 2027",
+      "hint": "Platz 1 = da will ich 2027 am liebsten hin",
+      "items": [
+        {
+          "label": "Strandurlaub",
+          "src": "/api/images/sort-strand.png"
+        },
+        {
+          "label": "Städtetrip",
+          "src": "/api/images/sort-staedtetrip.png"
+        },
+        {
+          "label": "Camping/Festival",
+          "src": "/api/images/sort-camping.png"
+        },
+        {
+          "label": "Skiurlaub",
+          "src": "/api/images/sort-ski.png"
+        },
+        {
+          "label": "Kreuzfahrt",
+          "src": "/api/images/sort-kreuzfahrt.png"
+        }
+      ]
+    },
+    {
+      "category": "Superkräfte",
+      "hint": "Platz 1 = hätte ich am liebsten",
+      "items": [
+        {
+          "label": "Zeitreisen",
+          "src": "/api/images/sort-zeitreisen.png"
+        },
+        {
+          "label": "Fliegen",
+          "src": "/api/images/sort-fliegen.png"
+        },
+        {
+          "label": "Unsichtbar sein",
+          "src": "/api/images/sort-unsichtbar.png"
+        },
+        {
+          "label": "Gedanken lesen",
+          "src": "/api/images/sort-gedanken.png"
+        }
+      ]
+    },
+    {
+      "category": "Um 3 Uhr nachts bin ich …",
+      "hint": "Platz 1 = am wahrscheinlichsten",
+      "items": [
+        {
+          "label": "Noch auf der Tanzfläche",
+          "src": "/api/images/sort-tanzflaeche.png"
+        },
+        {
+          "label": "Längst im Bett",
+          "src": "/api/images/sort-bett.png"
+        },
+        {
+          "label": "In tiefgründigen Gesprächen",
+          "src": "/api/images/sort-gespraeche.png"
+        },
+        {
+          "label": "Am Kühlschrank auf Snack-Suche",
+          "src": "/api/images/sort-kuehlschrank.png"
+        }
+      ]
+    }
+  ]
 }

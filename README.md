@@ -56,6 +56,8 @@ Hinweise:
   Andere Schreibweisen mit `|` anhängen (`München|Muenchen`).
 - **Schätzspiel:** „Anzeige“ ist der Lösungstext auf dem TV (leer = die Zahl). Änderst du die Zahl, wird sie in der
   Anzeige automatisch mitgeändert.
+- **A, B, C oder D?:** Pro Frage vier Antworten; der Punkt vor einer Antwort markiert die richtige. Mit „Backup“ markierte
+  Fragen sind Reserve: Der TV zählt sie bei „Frage x von y“ nicht mit und zeigt sie als „Zusatzfrage“.
 - Der **Spielstand** (Teams, Punkte) liegt im Browser. Darum läuft die App immer unter derselben Adresse
   (http://localhost:5173) – bitte immer `npm run dev` verwenden.
 
@@ -65,6 +67,9 @@ Bei **Top 30** und beim **Schätzspiel** erscheint ein Eintrag sofort auf dem TV
 mit **Enter** (springt gleich zum nächsten Team), durch Verlassen des Feldes oder bei Top 30 durch Auswahl aus der
 Vorschlagsliste. Halb getippte Wörter sieht niemand. Ein orange umrandetes Feld ist noch nicht übertragen, **Esc** verwirft.
 Top 30 zeigt Platz und Punkte sofort; beim Schätzspiel kommen Lösung und Sieger erst mit **„Aufdecken & auswerten“**.
+
+Bei **A, B, C oder D?** tippst du für jedes Team den Buchstaben vom Zettel an. Das Team erscheint sofort auf dem TV unter
+seiner Antwort (nochmal antippen nimmt den Tipp zurück). **„Auflösen“** färbt die richtige Antwort grün und vergibt die Punkte.
 
 ## Wertung
 

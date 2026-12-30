@@ -13,6 +13,7 @@ import {
   parseOrder,
   pingpongScores,
   previewAnswer,
+  quizScores,
   rotatedOrder,
   scoreRounds,
   sortierenScores,
@@ -260,5 +261,15 @@ describe('Gleich sortiert', () => {
   it('wertet nur aufgelöste Kategorien', () => {
     const state = { index: 0, orders: { 0: { a: ['ABCD', 'ABCD'] as [string, string] }, 1: { a: ['AB', 'BA'] as [string, string] } }, revealed: { 0: true } };
     expect(sortierenScores(state, [4, 2], ['a', 'b'])).toEqual({ a: 4, b: 0 });
+  });
+});
+
+describe('A, B, C oder D?', () => {
+  it('zählt nur richtige Tipps in aufgelösten Fragen', () => {
+    const state = {
+      answers: { 0: { a: 1, b: 2 }, 1: { a: 0, b: 0 }, 2: { a: 3, b: 3 } },
+      revealed: { 0: true, 1: true },
+    };
+    expect(quizScores(state, [1, 0, 3], ['a', 'b', 'c'])).toEqual({ a: 2, b: 1, c: 0 });
   });
 });
