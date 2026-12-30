@@ -1,7 +1,7 @@
 import type { TimerState } from '../logic/timer';
 import type { ThemeId } from '../theme/themes';
 
-export type GameId = 'top30' | 'pantomime' | 'pingpong' | 'schaetzen' | 'bilder' | 'gleich' | 'minute' | 'muenzen' | 'wasser' | 'sortieren';
+export type GameId = 'top30' | 'pantomime' | 'pingpong' | 'schaetzen' | 'bilder' | 'gleich' | 'minute' | 'muenzen' | 'wasser' | 'sortieren' | 'quiz';
 export type Screen = 'setup' | 'overview' | 'game' | 'finale';
 
 export interface Team {
@@ -125,6 +125,16 @@ export interface SortierenState {
   revealed: Record<number, boolean>;
 }
 
+export interface QuizState {
+  index: number;
+  /** Frage → Team → gewählte Antwort (0 = A … 3 = D); was hier steht, ist auf dem TV zu sehen. */
+  answers: Record<number, Record<string, number>>;
+  revealed: Record<number, boolean>;
+  /** Timer pro Frage; Dauer in Sekunden einstellbar. */
+  durationSec?: number;
+  timer?: TimerState;
+}
+
 export interface GameStates {
   top30: Top30State;
   pantomime: PantomimeState;
@@ -136,6 +146,7 @@ export interface GameStates {
   muenzen: MuenzenState;
   wasser: WasserState;
   sortieren: SortierenState;
+  quiz: QuizState;
 }
 
 export interface AppState {

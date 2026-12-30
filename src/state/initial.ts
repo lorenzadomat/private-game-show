@@ -2,7 +2,7 @@ import { timerIdle } from '../logic/timer';
 import { THEMES, type ThemeId } from '../theme/themes';
 import type { AppState, GameId, GameStates } from './types';
 
-export const ALL_GAMES: GameId[] = ['top30', 'muenzen', 'wasser', 'sortieren', 'pantomime', 'pingpong', 'schaetzen', 'bilder', 'gleich', 'minute'];
+export const ALL_GAMES: GameId[] = ['top30', 'muenzen', 'wasser', 'sortieren', 'quiz', 'pantomime', 'pingpong', 'schaetzen', 'bilder', 'gleich', 'minute'];
 
 /** Spiele, die ein neuer Abend standardmäßig enthält; die übrigen lassen sich im Setup dazunehmen. */
 export const DEFAULT_ORDER: GameId[] = ['top30', 'muenzen', 'wasser', 'sortieren'];
@@ -26,6 +26,7 @@ export function createGameStates(): GameStates {
     muenzen: { round: 0, pushed: {}, ranking: {}, evaluated: {} },
     wasser: { round: 0, values: {}, overflow: {}, revealed: {} },
     sortieren: { index: 0, orders: {}, revealed: {} },
+    quiz: { index: 0, answers: {}, revealed: {} },
   };
 }
 

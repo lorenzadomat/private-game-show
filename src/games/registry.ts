@@ -9,6 +9,7 @@ import { MinuteHost, minuteScores, MinuteTv } from './Minute';
 import { MuenzenHost, muenzenScores, MuenzenTv } from './Muenzen';
 import { PantomimeHost, pantomimeScores, PantomimeTv } from './Pantomime';
 import { describePingpong, PingpongHost, pingpongScores, PingpongTv } from './Pingpong';
+import { QuizHost, quizScores, QuizTv } from './Quiz';
 import { SchaetzenHost, schaetzenScores, SchaetzenTv } from './Schaetzen';
 import { SortierenHost, sortierenScores, SortierenTv } from './Sortieren';
 import { Top30Host, top30Scores, Top30Tv } from './Top30';
@@ -106,6 +107,24 @@ export const games: Record<GameId, GameDef> = {
     describe: describeWith(sortierenScores, 'gleich'),
     Host: SortierenHost,
     Tv: SortierenTv,
+  },
+  quiz: {
+    id: 'quiz',
+    title: 'A, B, C oder D?',
+    category: 'Quiz',
+    emoji: '❓',
+    description: 'Quizfragen mit vier Antworten – eine davon ist richtig.',
+    amount: (c) => `${c.quizQuestions.length} Fragen`,
+    rules: (c) => [
+      `${c.quizQuestions.length} Fragen mit je vier Antworten (A, B, C, D) – genau eine ist richtig.`,
+      'Jedes Team schreibt verdeckt seinen Buchstaben auf einen Zettel.',
+      'Jede richtige Antwort ist ein Punkt.',
+    ],
+    better: 'high',
+    scores: quizScores,
+    describe: describeWith(quizScores, 'richtig'),
+    Host: QuizHost,
+    Tv: QuizTv,
   },
   pantomime: {
     id: 'pantomime',

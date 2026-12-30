@@ -310,3 +310,21 @@ export function sortierenScores(state: SortierenState, itemCounts: number[], tea
   });
   return scores;
 }
+
+// ---------- A, B, C oder D? ----------
+
+export const QUIZ_LETTERS = ['A', 'B', 'C', 'D'] as const;
+
+/** Ein Punkt pro aufgelöster Frage, bei der das Team die richtige Antwort gewählt hat. */
+export function quizScores(
+  state: { answers: Record<number, Record<string, number>>; revealed: Record<number, boolean> },
+  correct: number[],
+  teamIds: string[],
+): Record<string, number> {
+  const right: Record<string, Record<string, boolean>> = {};
+  correct.forEach((c, i) => {
+    if (!state.revealed[i]) return;
+    right[i] = Object.fromEntries(teamIds.map((id) => [id, state.answers[i]?.[id] === c]));
+  });
+  return countTrue(right, teamIds);
+}

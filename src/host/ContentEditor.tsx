@@ -2,14 +2,15 @@ import { useEffect, useState, type ReactNode } from 'react';
 import { CommitInput, fmt, Picture } from '../components/ui';
 import { defaultContent, type Content } from '../data/content';
 import { deleteImage, editContent, replaceContent, uploadImage, useContent, useSaveStatus } from '../data/contentStore';
-import { displayName, parseNumber, TOP30_SIZE, updateDisplay } from '../logic/games';
+import { displayName, parseNumber, QUIZ_LETTERS, TOP30_SIZE, updateDisplay } from '../logic/games';
 
-type Section = 'top30' | 'wasser' | 'sortieren' | 'schaetzen' | 'bilder' | 'gleich' | 'pantomime' | 'minute' | 'allgemein';
+type Section = 'top30' | 'wasser' | 'sortieren' | 'quiz' | 'schaetzen' | 'bilder' | 'gleich' | 'pantomime' | 'minute' | 'allgemein';
 
 const SECTIONS: { id: Section; label: string }[] = [
   { id: 'top30', label: '📊 Top 30' },
   { id: 'wasser', label: '💧 Blind eingeschenkt' },
   { id: 'sortieren', label: '🔀 Gleich sortiert' },
+  { id: 'quiz', label: '❓ A, B, C oder D?' },
   { id: 'schaetzen', label: '🔢 Schätzspiel' },
   { id: 'bilder', label: '🖼️ Bilder-Quiz' },
   { id: 'gleich', label: '🧠 Gleich gedacht' },
@@ -48,6 +49,7 @@ export function ContentEditor() {
       {section === 'top30' && <RankingsEditor c={c} />}
       {section === 'wasser' && <WaterEditor c={c} />}
       {section === 'sortieren' && <SortEditor c={c} />}
+      {section === 'quiz' && <QuizEditor c={c} />}
       {section === 'schaetzen' && <EstimateEditor c={c} />}
       {section === 'bilder' && <PictureEditor c={c} />}
       {section === 'gleich' && (
@@ -292,6 +294,53 @@ function EstimateEditor({ c }: { c: Content }) {
   );
 }
 
+// ---------- A, B, C oder D? ----------
+
+function QuizEditor({ c }: { c: Content }) {
+  return (
+    <Panel
+      title={`Quizfragen (${c.quizQuestions.length})`}
+      hint="Vier Antworten pro Frage; den Punkt vor die richtige setzen. Der Hinweis ist nur für dich sichtbar."
+      actions={<button onClick={() => editContent((d) => void d.quizQuestions.push({ question: '', options: ['', '', '', ''], correct: 0 }))}>+ Frage</button>}
+    >
+      <div className="stack">
+        {c.quizQuestions.map((q, i) => (
+          <div key={i} className="edit-card">
+            <div className="edit-card-head">
+              <b>Frage {i + 1}</b>
+              <ItemActions list="quizQuestions" i={i} total={c.quizQuestions.length} />
+            </div>
+            <input placeholder="Frage" value={q.question} onChange={(e) => editContent((d) => void (d.quizQuestions[i].question = e.target.value))} />
+            <div className="quiz-edit-options">
+              {QUIZ_LETTERS.map((letter, o) => (
+                <label key={letter} className={`quiz-edit-option ${q.correct === o ? 'correct' : ''}`}>
+                  <input
+                    type="radio"
+                    name={`quiz-correct-${i}`}
+                    checked={q.correct === o}
+                    onChange={() => editContent((d) => void (d.quizQuestions[i].correct = o))}
+                    title="Richtige Antwort"
+                  />
+                  <b>{letter}</b>
+                  <input
+                    placeholder={`Antwort ${letter}`}
+                    value={q.options[o] ?? ''}
+                    onChange={(e) => editContent((d) => void (d.quizQuestions[i].options[o] = e.target.value))}
+                  />
+                </label>
+              ))}
+            </div>
+            <label className="field">
+              Hinweis (nur für dich)
+              <input value={q.note ?? ''} onChange={(e) => editContent((d) => void (d.quizQuestions[i].note = e.target.value || undefined))} />
+            </label>
+          </div>
+        ))}
+      </div>
+    </Panel>
+  );
+}
+
 /** ↑ ↓ ✕ für Einträge in einer Liste des Inhalts. */
 function ItemActions({
   list,
@@ -299,7 +348,7 @@ function ItemActions({
   total,
   onRemove,
 }: {
-  list: 'estimateQuestions' | 'pictureRounds' | 'waterRounds' | 'sortRounds';
+  list: 'estimateQuestions' | 'pictureRounds' | 'waterRounds' | 'sortRounds' | 'quizQuestions';
   i: number;
   total: number;
   onRemove?: () => void;
