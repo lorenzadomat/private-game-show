@@ -648,5 +648,330 @@
     ],
     "correct": 2,
     "note": "27 – seit dem Brexit Anfang 2020 nicht mehr 28."
+  },
+  {
+    "nr": 51,
+    "level": "leicht",
+    "question": "Wie heißt die Freundin von Micky Maus?",
+    "options": [
+      "Daisy",
+      "Minnie",
+      "Clarabella",
+      "Gundel"
+    ],
+    "correct": 1,
+    "note": "Minnie Maus. Daisy ist die Freundin von Donald Duck."
+  },
+  {
+    "nr": 52,
+    "level": "leicht",
+    "question": "Welche Form hat ein Stoppschild?",
+    "options": [
+      "Dreieck",
+      "Kreis",
+      "Achteck",
+      "Sechseck"
+    ],
+    "correct": 2,
+    "note": "Achteckig, rot mit weißer Schrift."
+  },
+  {
+    "nr": 53,
+    "level": "leicht",
+    "question": "In welcher Himmelsrichtung geht die Sonne unter?",
+    "options": [
+      "Norden",
+      "Osten",
+      "Süden",
+      "Westen"
+    ],
+    "correct": 3,
+    "note": "Im Osten geht sie auf, im Westen unter."
+  },
+  {
+    "nr": 54,
+    "level": "leicht",
+    "question": "Welches Gemüse macht Popeye stark?",
+    "options": [
+      "Spinat",
+      "Brokkoli",
+      "Grünkohl",
+      "Erbsen"
+    ],
+    "correct": 0,
+    "note": "Spinat aus der Dose."
+  },
+  {
+    "nr": 55,
+    "level": "leicht",
+    "question": "Was verschenkt man an Silvester traditionell als Glücksbringer?",
+    "options": [
+      "Schokohase",
+      "Lebkuchenherz",
+      "Zuckerstange",
+      "Marzipanschwein"
+    ],
+    "correct": 3,
+    "note": "Glücksschweinchen aus Marzipan – „Schwein gehabt“."
+  },
+  {
+    "nr": 56,
+    "level": "leicht",
+    "question": "Wer sang im Original „Last Christmas“?",
+    "options": [
+      "Wham!",
+      "Mariah Carey",
+      "Queen",
+      "Take That"
+    ],
+    "correct": 0,
+    "note": "Wham! (George Michael und Andrew Ridgeley), 1984."
+  },
+  {
+    "nr": 57,
+    "level": "leicht",
+    "question": "Welches Hogwarts-Haus hat eine Schlange als Wappentier?",
+    "options": [
+      "Gryffindor",
+      "Hufflepuff",
+      "Slytherin",
+      "Ravenclaw"
+    ],
+    "correct": 2,
+    "note": "Slytherin. Gryffindor: Löwe, Hufflepuff: Dachs, Ravenclaw: Adler."
+  },
+  {
+    "nr": 58,
+    "level": "leicht",
+    "question": "Wie viele Ringe hat die olympische Flagge?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correct": 1,
+    "note": "Fünf Ringe für die fünf Erdteile."
+  },
+  {
+    "nr": 59,
+    "level": "mittel",
+    "question": "Welches Tier steht im chinesischen Kalender für das Jahr 2026?",
+    "options": [
+      "Drache",
+      "Schlange",
+      "Pferd",
+      "Ziege"
+    ],
+    "correct": 2,
+    "note": "Pferd (ab dem chinesischen Neujahr am 17.02.2026). 2024 Drache, 2025 Schlange, 2027 Ziege."
+  },
+  {
+    "nr": 60,
+    "level": "mittel",
+    "question": "Wer wurde 2022 Fußball-Weltmeister?",
+    "options": [
+      "Frankreich",
+      "Argentinien",
+      "Brasilien",
+      "Kroatien"
+    ],
+    "correct": 1,
+    "note": "Argentinien, im Finale in Katar gegen Frankreich im Elfmeterschießen."
+  },
+  {
+    "nr": 61,
+    "level": "mittel",
+    "question": "Welches chemische Symbol steht für Gold?",
+    "options": [
+      "Au",
+      "Ag",
+      "Go",
+      "Gd"
+    ],
+    "correct": 0,
+    "note": "Au, von lateinisch „aurum“. Ag ist Silber."
+  },
+  {
+    "nr": 62,
+    "level": "mittel",
+    "question": "Wie heißt die Hauptstadt der Türkei?",
+    "options": [
+      "Istanbul",
+      "Ankara",
+      "Izmir",
+      "Antalya"
+    ],
+    "correct": 1,
+    "note": "Ankara – nicht Istanbul."
+  },
+  {
+    "nr": 63,
+    "level": "mittel",
+    "question": "Wie viele Sterne hat die Flagge der Europäischen Union?",
+    "options": [
+      "12",
+      "15",
+      "27",
+      "28"
+    ],
+    "correct": 0,
+    "note": "12 – die Zahl steht für Vollkommenheit, nicht für die Anzahl der Länder."
+  },
+  {
+    "nr": 64,
+    "level": "mittel",
+    "question": "An welchem Neujahrstag wurde der Euro als Bargeld eingeführt?",
+    "options": [
+      "1999",
+      "2000",
+      "2002",
+      "2004"
+    ],
+    "correct": 2,
+    "note": "1. Januar 2002. Als Buchgeld gab es ihn schon seit 1999."
+  },
+  {
+    "nr": 65,
+    "level": "mittel",
+    "question": "Auf welchen Wochentag fällt der 1. Januar 2027?",
+    "options": [
+      "Mittwoch",
+      "Donnerstag",
+      "Freitag",
+      "Samstag"
+    ],
+    "correct": 2,
+    "note": "Freitag (Silvester 2026 ist ein Donnerstag)."
+  },
+  {
+    "nr": 66,
+    "level": "mittel",
+    "question": "Welcher Fluss fließt durch Paris?",
+    "options": [
+      "Loire",
+      "Rhône",
+      "Themse",
+      "Seine"
+    ],
+    "correct": 3,
+    "note": "Die Seine. Die Themse fließt durch London."
+  },
+  {
+    "nr": 67,
+    "level": "mittel",
+    "question": "In welchem Jahr landete der erste Mensch auf dem Mond?",
+    "options": [
+      "1959",
+      "1964",
+      "1966",
+      "1969"
+    ],
+    "correct": 3,
+    "note": "20. Juli 1969, Apollo 11 mit Neil Armstrong."
+  },
+  {
+    "nr": 68,
+    "level": "mittel",
+    "question": "Wie heißt der höchste Berg Deutschlands?",
+    "options": [
+      "Brocken",
+      "Watzmann",
+      "Feldberg",
+      "Zugspitze"
+    ],
+    "correct": 3,
+    "note": "Zugspitze, 2.962 m."
+  },
+  {
+    "nr": 69,
+    "level": "schwer",
+    "question": "Wie lange braucht das Licht der Sonne bis zur Erde?",
+    "options": [
+      "Etwa 8 Sekunden",
+      "Etwa 8 Minuten",
+      "Etwa 8 Stunden",
+      "Etwa 8 Tage"
+    ],
+    "correct": 1,
+    "note": "Rund 8 Minuten und 20 Sekunden."
+  },
+  {
+    "nr": 70,
+    "level": "schwer",
+    "question": "Welches Organ produziert Insulin?",
+    "options": [
+      "Leber",
+      "Niere",
+      "Bauchspeicheldrüse",
+      "Milz"
+    ],
+    "correct": 2,
+    "note": "Die Bauchspeicheldrüse (Pankreas)."
+  },
+  {
+    "nr": 71,
+    "level": "schwer",
+    "question": "In welchem Land wurde das Feuerwerk erfunden?",
+    "options": [
+      "China",
+      "Indien",
+      "Italien",
+      "Persien"
+    ],
+    "correct": 0,
+    "note": "In China, wohl vor über 1.000 Jahren – mit Schwarzpulver."
+  },
+  {
+    "nr": 72,
+    "level": "schwer",
+    "question": "Welches Land hat die meisten Pyramiden?",
+    "options": [
+      "Ägypten",
+      "Sudan",
+      "Mexiko",
+      "Peru"
+    ],
+    "correct": 1,
+    "note": "Der Sudan mit rund 200 bis 250 nubischen Pyramiden, Ägypten hat etwa 120."
+  },
+  {
+    "nr": 73,
+    "level": "schwer",
+    "question": "Wo wurde die Pizza Hawaii erfunden?",
+    "options": [
+      "Hawaii (USA)",
+      "Italien",
+      "Australien",
+      "Kanada"
+    ],
+    "correct": 3,
+    "note": "1962 in Kanada, von Sam Panopoulos in Chatham (Ontario)."
+  },
+  {
+    "nr": 74,
+    "level": "schwer",
+    "question": "In welcher Stadt findet das berühmte Neujahrskonzert statt, das jedes Jahr am 1. Januar weltweit übertragen wird?",
+    "options": [
+      "Berlin",
+      "Salzburg",
+      "Wien",
+      "Prag"
+    ],
+    "correct": 2,
+    "note": "Wien, gespielt von den Wiener Philharmonikern im Musikverein."
+  },
+  {
+    "nr": 75,
+    "level": "schwer",
+    "question": "Was bedeutet das lateinische „Prosit“ wörtlich?",
+    "options": [
+      "Zum Wohl",
+      "Trink aus",
+      "Auf die Gesundheit",
+      "Es möge nützen"
+    ],
+    "correct": 3,
+    "note": "Von lateinisch „prodesse“ = nützen: „Es möge nützen“."
   }
 ]
