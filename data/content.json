@@ -1303,6 +1303,50 @@
           "src": ""
         }
       ]
+    },
+    {
+      "category": "Superkräfte",
+      "hint": "Platz 1 = hätte ich am liebsten",
+      "items": [
+        {
+          "label": "🕰️ Zeitreisen",
+          "src": ""
+        },
+        {
+          "label": "🦸 Fliegen",
+          "src": ""
+        },
+        {
+          "label": "👻 Unsichtbar sein",
+          "src": ""
+        },
+        {
+          "label": "🧠 Gedanken lesen",
+          "src": ""
+        }
+      ]
+    },
+    {
+      "category": "Um 3 Uhr nachts bin ich …",
+      "hint": "Platz 1 = am wahrscheinlichsten",
+      "items": [
+        {
+          "label": "🕺 Noch auf der Tanzfläche",
+          "src": ""
+        },
+        {
+          "label": "😴 Längst im Bett",
+          "src": ""
+        },
+        {
+          "label": "💬 In tiefgründigen Gesprächen",
+          "src": ""
+        },
+        {
+          "label": "🍟 Am Kühlschrank auf Snack-Suche",
+          "src": ""
+        }
+      ]
     }
   ]
 }
